@@ -1,0 +1,358 @@
+{
+  "splits": {
+    "train": {
+      "qa_pairs": 19654,
+      "unique_images": 2599,
+      "closed": 9751,
+      "open": 9903,
+      "closed_frac": 0.496,
+      "yes": 5378,
+      "no": 4373,
+      "yes_frac_of_closed": 0.552,
+      "qa_per_image": {
+        "mean": 7.56,
+        "median": 7.0,
+        "max": 32
+      },
+      "open_answer_words": {
+        "mean": 2.57,
+        "median": 1.0,
+        "max": 34
+      },
+      "top_question_starts": [
+        [
+          "what is",
+          4762
+        ],
+        [
+          "what does",
+          2048
+        ],
+        [
+          "does this",
+          1844
+        ],
+        [
+          "where is",
+          1094
+        ],
+        [
+          "what are",
+          416
+        ],
+        [
+          "is the",
+          253
+        ],
+        [
+          "does the",
+          231
+        ],
+        [
+          "where does",
+          199
+        ],
+        [
+          "what shows",
+          174
+        ],
+        [
+          "is oral",
+          172
+        ]
+      ],
+      "top_open_answers": [
+        [
+          "oral",
+          370
+        ],
+        [
+          "cardiovascular",
+          308
+        ],
+        [
+          "hematologic",
+          266
+        ],
+        [
+          "gastrointestinal",
+          264
+        ],
+        [
+          "endocrine",
+          250
+        ],
+        [
+          "lung",
+          208
+        ],
+        [
+          "hepatobiliary",
+          193
+        ],
+        [
+          "nervous",
+          178
+        ],
+        [
+          "female reproductive",
+          176
+        ],
+        [
+          "vasculature",
+          161
+        ]
+      ]
+    },
+    "validation": {
+      "qa_pairs": 6259,
+      "unique_images": 832,
+      "closed": 3125,
+      "open": 3134,
+      "closed_frac": 0.499,
+      "yes": 1712,
+      "no": 1413,
+      "yes_frac_of_closed": 0.548,
+      "qa_per_image": {
+        "mean": 7.52,
+        "median": 7.0,
+        "max": 32
+      },
+      "open_answer_words": {
+        "mean": 2.58,
+        "median": 1.0,
+        "max": 28
+      },
+      "top_question_starts": [
+        [
+          "what is",
+          1557
+        ],
+        [
+          "what does",
+          655
+        ],
+        [
+          "does this",
+          593
+        ],
+        [
+          "where is",
+          352
+        ],
+        [
+          "what are",
+          114
+        ],
+        [
+          "is the",
+          87
+        ],
+        [
+          "does the",
+          61
+        ],
+        [
+          "is oral",
+          56
+        ],
+        [
+          "is hepatobiliary",
+          55
+        ],
+        [
+          "is cardiovascular",
+          51
+        ]
+      ],
+      "top_open_answers": [
+        [
+          "oral",
+          117
+        ],
+        [
+          "hepatobiliary",
+          100
+        ],
+        [
+          "cardiovascular",
+          98
+        ],
+        [
+          "liver",
+          85
+        ],
+        [
+          "hematologic",
+          74
+        ],
+        [
+          "lung",
+          74
+        ],
+        [
+          "gastrointestinal",
+          68
+        ],
+        [
+          "endocrine",
+          66
+        ],
+        [
+          "spleen",
+          57
+        ],
+        [
+          "vasculature",
+          55
+        ]
+      ]
+    },
+    "test": {
+      "qa_pairs": 6719,
+      "unique_images": 858,
+      "closed": 3362,
+      "open": 3357,
+      "closed_frac": 0.5,
+      "yes": 1816,
+      "no": 1546,
+      "yes_frac_of_closed": 0.54,
+      "qa_per_image": {
+        "mean": 7.83,
+        "median": 7.0,
+        "max": 28
+      },
+      "open_answer_words": {
+        "mean": 2.52,
+        "median": 1.0,
+        "max": 27
+      },
+      "top_question_starts": [
+        [
+          "what is",
+          1646
+        ],
+        [
+          "what does",
+          682
+        ],
+        [
+          "does this",
+          639
+        ],
+        [
+          "where is",
+          360
+        ],
+        [
+          "what are",
+          135
+        ],
+        [
+          "does the",
+          86
+        ],
+        [
+          "is the",
+          71
+        ],
+        [
+          "is cardiovascular",
+          66
+        ],
+        [
+          "what shows",
+          65
+        ],
+        [
+          "where does",
+          65
+        ]
+      ],
+      "top_open_answers": [
+        [
+          "cardiovascular",
+          128
+        ],
+        [
+          "endocrine",
+          96
+        ],
+        [
+          "oral",
+          89
+        ],
+        [
+          "hepatobiliary",
+          87
+        ],
+        [
+          "gastrointestinal",
+          84
+        ],
+        [
+          "hematologic",
+          72
+        ],
+        [
+          "vasculature",
+          70
+        ],
+        [
+          "female reproductive",
+          62
+        ],
+        [
+          "liver",
+          60
+        ],
+        [
+          "lung",
+          59
+        ]
+      ]
+    }
+  },
+  "overlap": {
+    "train&validation": {
+      "exact": 1,
+      "ahash_near_duplicate": 7
+    },
+    "train&test": {
+      "exact": 0,
+      "ahash_near_duplicate": 7
+    },
+    "validation&test": {
+      "exact": 0,
+      "ahash_near_duplicate": 4
+    }
+  },
+  "train_removed_for_leakage": 53,
+  "train_removed_exact": 1,
+  "train_removed_near_duplicate": 52,
+  "kb_images": 2546,
+  "examples": [
+    {
+      "image_id": "c35ca325ff821793",
+      "description": "Where are liver stem cells (oval cells) located? In the canals of hering. What are stained here with an immunohistochemical stain for cytokeratin 7? Bile duct cells and canals of hering. What are bile duct cells and canals of hering stained here with for cytokeratin 7? An immunohistochemical stain. Are bile duct cells and canals of hering stained here with an immunohistochemical stain for cytokeratin 7? Yes."
+    },
+    {
+      "image_id": "067ce82f80bd12c9",
+      "description": "What do the areas of white chalky deposits represent? Foci of fat necrosis. How do the areas of white chalky deposits represent foci of fat necrosis? With calcium soap formation (saponification). Do the areas of white chalky deposits represent foci of fat necrosis with calcium soap formation at sites of lipid breakdown in the mesentery? Yes. What represent foci of fat necrosis with calcium soap formation at sites of lipid breakdown in the mesentery? The areas of white chalky deposits. Where do areas of white chalky deposits represent foci of fat necrosis with calcium soap formation? At sites of lipid breakdown in the mesentery."
+    },
+    {
+      "image_id": "70b89138cc7314f3",
+      "description": "Is embolus derived from a lower-extremity deep venous thrombus lodged in a pulmonary artery branch? Yes. What is lodged in a pulmonary artery branch? Embolus."
+    },
+    {
+      "image_id": "25d28a2ea056e10b",
+      "description": "Hyperplasia without atypia is characterized by nests of closely packed glands. Is hyperplasia without atypia characterized by nests of closely packed glands? Yes. What is characterized by nests of closely packed glands? Hyperplasia without atypia. What is hyperplasia without atypia characterized by? Nests of closely packed glands."
+    },
+    {
+      "image_id": "026c39f609e9691c",
+      "description": "This is from the gastrointestinal system. Gastrointestinal is present. Esophagus is present. Varices is present."
+    }
+  ],
+  "seed": 42,
+  "seconds": 11.5
+}

@@ -1,0 +1,76 @@
+{
+  "majority": {
+    "gold=no/pred=yes": 117,
+    "gold=yes/pred=yes": 133
+  },
+  "nn_copy@1": {
+    "gold=no/pred=no": 11,
+    "gold=no/pred=other": 94,
+    "gold=no/pred=yes": 12,
+    "gold=yes/pred=no": 5,
+    "gold=yes/pred=other": 86,
+    "gold=yes/pred=yes": 42
+  },
+  "nn_copy@5": {
+    "gold=no/pred=no": 29,
+    "gold=no/pred=other": 72,
+    "gold=no/pred=yes": 16,
+    "gold=yes/pred=no": 7,
+    "gold=yes/pred=other": 56,
+    "gold=yes/pred=yes": 70
+  },
+  "no_rag": {
+    "gold=no/pred=no": 105,
+    "gold=no/pred=yes": 12,
+    "gold=yes/pred=no": 116,
+    "gold=yes/pred=yes": 17
+  },
+  "random_rag@5": {
+    "gold=no/pred=no": 104,
+    "gold=no/pred=other": 11,
+    "gold=no/pred=yes": 2,
+    "gold=yes/pred=no": 111,
+    "gold=yes/pred=other": 18,
+    "gold=yes/pred=yes": 4
+  },
+  "rag@1": {
+    "gold=no/pred=no": 98,
+    "gold=no/pred=other": 9,
+    "gold=no/pred=yes": 10,
+    "gold=yes/pred=no": 64,
+    "gold=yes/pred=other": 8,
+    "gold=yes/pred=yes": 61
+  },
+  "rag@3": {
+    "gold=no/pred=no": 103,
+    "gold=no/pred=other": 6,
+    "gold=no/pred=yes": 8,
+    "gold=yes/pred=no": 74,
+    "gold=yes/pred=other": 7,
+    "gold=yes/pred=yes": 52
+  },
+  "rag@5": {
+    "gold=no/pred=no": 105,
+    "gold=no/pred=other": 5,
+    "gold=no/pred=yes": 7,
+    "gold=yes/pred=no": 73,
+    "gold=yes/pred=other": 7,
+    "gold=yes/pred=yes": 53
+  },
+  "rag@10": {
+    "gold=no/pred=no": 108,
+    "gold=no/pred=other": 3,
+    "gold=no/pred=yes": 6,
+    "gold=yes/pred=no": 75,
+    "gold=yes/pred=other": 3,
+    "gold=yes/pred=yes": 55
+  },
+  "rag_clip@5": {
+    "gold=no/pred=no": 103,
+    "gold=no/pred=other": 10,
+    "gold=no/pred=yes": 4,
+    "gold=yes/pred=no": 77,
+    "gold=yes/pred=other": 15,
+    "gold=yes/pred=yes": 41
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "model": "clip",
+  "rule": "1.0 percentile of validation top-1 image similarity",
+  "threshold": 0.8102,
+  "val_top1": {
+    "min": 0.6655426621437073,
+    "p1": 0.8101588094234466,
+    "p5": 0.8542363345623016,
+    "median": 0.9431827068328857,
+    "max": 0.9906822443008423
+  },
+  "val_rejected_frac": 0.010817307692307692,
+  "hit_rate_by_top1_bin": [
+    {
+      "score_from": 0.6655426621437073,
+      "score_to": 0.9012950301170349,
+      "n": 444,
+      "answer_hit@5": 0.5720720720720721
+    },
+    {
+      "score_from": 0.9012950301170349,
+      "score_to": 0.9322431325912476,
+      "n": 443,
+      "answer_hit@5": 0.6162528216704289
+    },
+    {
+      "score_from": 0.9322431325912476,
+      "score_to": 0.9528828620910644,
+      "n": 443,
+      "answer_hit@5": 0.5553047404063205
+    },
+    {
+      "score_from": 0.9528828620910644,
+      "score_to": 0.9713635444641113,
+      "n": 448,
+      "answer_hit@5": 0.6049107142857143
+    },
+    {
+      "score_from": 0.9713635444641113,
+      "score_to": 0.9906822443008423,
+      "n": 446,
+      "answer_hit@5": 0.695067264573991
+    }
+  ],
+  "ood_top1": {
+    "uniform noise": 0.7454668283462524,
+    "gaussian noise": 0.8203781843185425,
+    "flat black": 0.7983040809631348,
+    "flat white": 0.8013489246368408,
+    "flat red": 0.8050142526626587,
+    "flat green": 0.8034573793411255,
+    "flat pink (H&E-like colour)": 0.8004581332206726,
+    "checkerboard": 0.7315834164619446,
+    "text document": 0.6495344638824463,
+    "cartoon landscape": 0.6424342393875122
+  },
+  "ood_rejected": {
+    "uniform noise": true,
+    "gaussian noise": false,
+    "flat black": true,
+    "flat white": true,
+    "flat red": true,
+    "flat green": true,
+    "flat pink (H&E-like colour)": true,
+    "checkerboard": true,
+    "text document": true,
+    "cartoon landscape": true
+  },
+  "ood_rejected_frac": 0.9
+}

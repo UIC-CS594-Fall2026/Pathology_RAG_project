@@ -1,0 +1,4002 @@
+[
+  {
+    "image_id": "aa888954c5beb3a5",
+    "split": "test",
+    "question": "is oral present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 0
+  },
+  {
+    "image_id": "3da6cdaaf6071268",
+    "split": "test",
+    "question": "are the tumor cells positive for the stem cell marker cd34 and the myeloid lineage specific markers cd33 and cd15 subset?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 1
+  },
+  {
+    "image_id": "c61f8ea62ecfbbbc",
+    "split": "test",
+    "question": "does this image show nodular tumor cut surface natural color yellow and white typical gross sarcoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 2
+  },
+  {
+    "image_id": "2436fe4b87369328",
+    "split": "test",
+    "question": "is sporotrichosis present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 3
+  },
+  {
+    "image_id": "18a01bcc622a1d1c",
+    "split": "test",
+    "question": "is chronic ischemia present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 4
+  },
+  {
+    "image_id": "51bc266fbceafaef",
+    "split": "test",
+    "question": "does this image show gravid uterus?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 5
+  },
+  {
+    "image_id": "c428ae04a6e1636e",
+    "split": "test",
+    "question": "are pagets disease present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 6
+  },
+  {
+    "image_id": "e64566ed95846332",
+    "split": "test",
+    "question": "is retroperitoneum present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 7
+  },
+  {
+    "image_id": "a4a9988fd56991b8",
+    "split": "test",
+    "question": "are the vesselwall filled with blood clot?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 8
+  },
+  {
+    "image_id": "e48557288251e633",
+    "split": "test",
+    "question": "is cardiovascular present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 9
+  },
+  {
+    "image_id": "df6759b83d7249e4",
+    "split": "test",
+    "question": "does choanal atresia show normal pancreas?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 10
+  },
+  {
+    "image_id": "223e211d36a7b148",
+    "split": "test",
+    "question": "is band constriction in skin above ankle of infant present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 11
+  },
+  {
+    "image_id": "06dbc379a0a3060d",
+    "split": "test",
+    "question": "is no cystic aortic lesions present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 12
+  },
+  {
+    "image_id": "9ae63b9f5b2bad75",
+    "split": "test",
+    "question": "does this image show heart, recent coronary artery bypass graft?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 13
+  },
+  {
+    "image_id": "9f82340ebb81ab74",
+    "split": "test",
+    "question": "is surface present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 14
+  },
+  {
+    "image_id": "43973ca1ced0a169",
+    "split": "test",
+    "question": "is hand present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 15
+  },
+  {
+    "image_id": "423cf1ad67cd92b2",
+    "split": "test",
+    "question": "does this image show gram negative septicemia due to scalp electrode in a neonate?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 16
+  },
+  {
+    "image_id": "a4265325c6c55874",
+    "split": "test",
+    "question": "does situs inversus show malignant cells mixed mesodermal tumor of uterus?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 17
+  },
+  {
+    "image_id": "b8104e95b6023ae3",
+    "split": "test",
+    "question": "is this present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 18
+  },
+  {
+    "image_id": "3b1f524e5fc96150",
+    "split": "test",
+    "question": "does this section show newborn with renal polycystic disease legs are too short?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 19
+  },
+  {
+    "image_id": "0bc3cb92a4730f7b",
+    "split": "test",
+    "question": "does this image show obvious lesion?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 20
+  },
+  {
+    "image_id": "533a9896aae04c83",
+    "split": "test",
+    "question": "is metastatic neuroblastoma present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 21
+  },
+  {
+    "image_id": "3506c29285d3b1b5",
+    "split": "test",
+    "question": "does this typical lesion show brain lymphoma?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 22
+  },
+  {
+    "image_id": "bf87ec08d56dde8c",
+    "split": "test",
+    "question": "does abdomen show excellent?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 23
+  },
+  {
+    "image_id": "051d20763b041d63",
+    "split": "test",
+    "question": "does this image show tracheotomy site, granulation tissue?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 24
+  },
+  {
+    "image_id": "06d3239ca563bded",
+    "split": "test",
+    "question": "does this image show iron stain?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 25
+  },
+  {
+    "image_id": "bb6a5fb8f3ffbb80",
+    "split": "test",
+    "question": "does pinworm show lung, congestion, heart failure cells hemosiderin laden macrophages?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 26
+  },
+  {
+    "image_id": "0f5e67d4872862ce",
+    "split": "test",
+    "question": "does this image show leukoplakia?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 27
+  },
+  {
+    "image_id": "e652df2b8ef6bd87",
+    "split": "test",
+    "question": "does opened muscle show lung, infarct, acute and organized?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 28
+  },
+  {
+    "image_id": "06dbc379a0a3060d",
+    "split": "test",
+    "question": "is joints present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 29
+  },
+  {
+    "image_id": "600701c3051dc540",
+    "split": "test",
+    "question": "does band constriction in skin above ankle of infant show wrights?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 30
+  },
+  {
+    "image_id": "3b1f524e5fc96150",
+    "split": "test",
+    "question": "is good example tastefully shown with face out of picture and genitalia present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 31
+  },
+  {
+    "image_id": "bb952d4b42474990",
+    "split": "test",
+    "question": "is angiogram saphenous vein bypass graft present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 32
+  },
+  {
+    "image_id": "ef9d8c6bbd979744",
+    "split": "test",
+    "question": "is nervous present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 33
+  },
+  {
+    "image_id": "565c288f59e55569",
+    "split": "test",
+    "question": "is female reproductive present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 34
+  },
+  {
+    "image_id": "bf3e14af7f1a9719",
+    "split": "test",
+    "question": "are the vascular changes hyaline arteriolosclerosis and intimal thickening of small blood vessels in the glomerular tuft?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 35
+  },
+  {
+    "image_id": "081b782d503fcc0c",
+    "split": "test",
+    "question": "is the aorta with mild atherosclerosis composed of fibrous plaques?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 36
+  },
+  {
+    "image_id": "6ce97f151470ea21",
+    "split": "test",
+    "question": "is sarcoidosis present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 37
+  },
+  {
+    "image_id": "6b5f00f253dfd00e",
+    "split": "test",
+    "question": "did early (reversible) ischemic injury increase eosinophilia of cytoplasm, and swelling of occasional cells?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 38
+  },
+  {
+    "image_id": "883667e7a7faff12",
+    "split": "test",
+    "question": "is this image shows of smooth muscle cell with lipid in sarcoplasm and lipid present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 39
+  },
+  {
+    "image_id": "5dcf6a779bbbe0fd",
+    "split": "test",
+    "question": "do this image shows lung, bronchopneumonia, bacterial, tissue gram stain?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 40
+  },
+  {
+    "image_id": "43973ca1ced0a169",
+    "split": "test",
+    "question": "is tuberculosis present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 41
+  },
+  {
+    "image_id": "253f7ae84dd6c2ad",
+    "split": "test",
+    "question": "does this image show organisms not appendix structures in photo?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 42
+  },
+  {
+    "image_id": "565c288f59e55569",
+    "split": "test",
+    "question": "does this image show excellent example of rather large submucous myoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 43
+  },
+  {
+    "image_id": "41826f1b4153ca97",
+    "split": "test",
+    "question": "does this image show thyroid, hashimotos?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 44
+  },
+  {
+    "image_id": "720a68f3ca53301d",
+    "split": "test",
+    "question": "is foot present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 45
+  },
+  {
+    "image_id": "b95fbd2c90b790c4",
+    "split": "test",
+    "question": "does myocardium show kidney, polyarteritis nodosa?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 46
+  },
+  {
+    "image_id": "68898802c6f33ad7",
+    "split": "test",
+    "question": "does cortical nodule show tunica propria granulomas?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 47
+  },
+  {
+    "image_id": "e48557288251e633",
+    "split": "test",
+    "question": "does chest and abdomen slide show heart, myocardial infarction, wavey fiber change, necrtosis, hemorrhage, and dissection?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 48
+  },
+  {
+    "image_id": "b8104e95b6023ae3",
+    "split": "test",
+    "question": "does nodular tumor show coronary artery atherosclerosis?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 49
+  },
+  {
+    "image_id": "d9015652fa42b6ef",
+    "split": "test",
+    "question": "does side show spleen, hyaline perisplenitis associated with ascites?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 50
+  },
+  {
+    "image_id": "654212eb43305889",
+    "split": "test",
+    "question": "is all the fat necrosis present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 51
+  },
+  {
+    "image_id": "0896281293fdea2c",
+    "split": "test",
+    "question": "is bone , calvarium present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 52
+  },
+  {
+    "image_id": "1d13efd1ac63049d",
+    "split": "test",
+    "question": "does case of peritonitis slide show typical infiltrating adenocarcinoma and normal mucosa?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 53
+  },
+  {
+    "image_id": "da0cb04ebcebbd17",
+    "split": "test",
+    "question": "does this image show brain, herpes inclusion bodies?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 54
+  },
+  {
+    "image_id": "aa0baa8f70852206",
+    "split": "test",
+    "question": "does this image show 18 hours after cesarean section?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 55
+  },
+  {
+    "image_id": "28cc0715e063fd9d",
+    "split": "test",
+    "question": "does the basement membrane material protrude?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 56
+  },
+  {
+    "image_id": "14dcc92942d71c68",
+    "split": "test",
+    "question": "does this image show view from back typical example?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 57
+  },
+  {
+    "image_id": "13e1d959da78dd98",
+    "split": "test",
+    "question": "is 4 month old child several slides from this case well shown?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 58
+  },
+  {
+    "image_id": "880148a1ba3a7fc0",
+    "split": "test",
+    "question": "is simian crease present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 59
+  },
+  {
+    "image_id": "61b2dfa185a9b64e",
+    "split": "test",
+    "question": "does this image show infiltrating adenocarcinoma through smooth muscle typical for this lesion?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 60
+  },
+  {
+    "image_id": "4f04adbcd5d91a4b",
+    "split": "test",
+    "question": "is muscle atrophy present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 61
+  },
+  {
+    "image_id": "a217e8410f4bcd06",
+    "split": "test",
+    "question": "does this image show splenic infarcts?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 62
+  },
+  {
+    "image_id": "c9328c749536bfa2",
+    "split": "test",
+    "question": "does microscopic appearance of the thickened endocardium, which contains smooth muscle cells and abundant acid mucopolysaccharides blue-green in this movat stain?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 63
+  },
+  {
+    "image_id": "870c9752864b835d",
+    "split": "test",
+    "question": "does this image show close-up view of cross sectioned rib lesion showing white neoplastic lesion with hemorrhagic center?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 64
+  },
+  {
+    "image_id": "92a5cac9636f885a",
+    "split": "test",
+    "question": "is a fibrous capsule seen?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 65
+  },
+  {
+    "image_id": "9a8cdb3de8492954",
+    "split": "test",
+    "question": "is oral present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 66
+  },
+  {
+    "image_id": "99cb6efff4867caa",
+    "split": "test",
+    "question": "is larynx present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 67
+  },
+  {
+    "image_id": "357e56c4c0ed97d9",
+    "split": "test",
+    "question": "does this image show view of petrous portion temporal bone rather close-up 22yo man 37 foot fall?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 68
+  },
+  {
+    "image_id": "b6e5a66d081b56ea",
+    "split": "test",
+    "question": "is chest and abdomen slide present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 69
+  },
+  {
+    "image_id": "27ac961df2cbef41",
+    "split": "test",
+    "question": "does retroperitoneal leiomyosarcoma show pituitary, chromaphobe adenoma?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 70
+  },
+  {
+    "image_id": "c9d393238f06229d",
+    "split": "test",
+    "question": "is a giant cell with inclusions also seen in the photomicrograph?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 71
+  },
+  {
+    "image_id": "1fbc68eb35639a13",
+    "split": "test",
+    "question": "does this image show sarcoplasmic reticulum?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 72
+  },
+  {
+    "image_id": "32c0bfabed36c922",
+    "split": "test",
+    "question": "does this image show epithelial component resembling endometrium?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 73
+  },
+  {
+    "image_id": "c0bc5fbc75198460",
+    "split": "test",
+    "question": "does this image show osteoblastoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 74
+  },
+  {
+    "image_id": "e9bd7fa8cb7685fa",
+    "split": "test",
+    "question": "is palmar crease normal present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 75
+  },
+  {
+    "image_id": "b352c3abab7a0562",
+    "split": "test",
+    "question": "does this image show abortive glomeruli?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 76
+  },
+  {
+    "image_id": "eca6f297acaab338",
+    "split": "test",
+    "question": "is this typical thecoma with yellow foci present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 77
+  },
+  {
+    "image_id": "02abce6f2a72c38d",
+    "split": "test",
+    "question": "is this photo of infant from head to toe present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 78
+  },
+  {
+    "image_id": "0bc3cb92a4730f7b",
+    "split": "test",
+    "question": "does typical tuberculous exudate show obvious lesion?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 79
+  },
+  {
+    "image_id": "a2e3608a823d18fc",
+    "split": "test",
+    "question": "does this image show abdominal aorta, severe atherosclerosis?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 80
+  },
+  {
+    "image_id": "6f9ab28364728ba0",
+    "split": "test",
+    "question": "does this image show liver, cholestasis and cirrhosis in a patient with cystic fibrosis?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 81
+  },
+  {
+    "image_id": "a9591774b2df8b6b",
+    "split": "test",
+    "question": "is subependymal giant cell astrocytoma present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 82
+  },
+  {
+    "image_id": "db040c7e55a444a3",
+    "split": "test",
+    "question": "is ewing sarcoma composed of sheets of small round cells with small amounts of clear cytoplasm?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 83
+  },
+  {
+    "image_id": "a742523f1d541bbc",
+    "split": "test",
+    "question": "is vasculature present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 84
+  },
+  {
+    "image_id": "8d91cf02685b38cd",
+    "split": "test",
+    "question": "is alpha smooth muscle actin immunohistochemical present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 85
+  },
+  {
+    "image_id": "66e7cacc7674add2",
+    "split": "test",
+    "question": "is this more cellular and disorganized than fig.654?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 86
+  },
+  {
+    "image_id": "4acd28d8015d00be",
+    "split": "test",
+    "question": "is quite good liver present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 87
+  },
+  {
+    "image_id": "9b5f9eb7b382ab0a",
+    "split": "test",
+    "question": "does mucicarmine show acute pancreatitis?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 88
+  },
+  {
+    "image_id": "b31311d43c8160ad",
+    "split": "test",
+    "question": "does this image show view of uterus tubes and ovaries showing large nodular metastatic tumor masses on ovaries?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 89
+  },
+  {
+    "image_id": "e652df2b8ef6bd87",
+    "split": "test",
+    "question": "is metastatic pancreas carcinoma present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 90
+  },
+  {
+    "image_id": "7f74e7ff13f5c1cb",
+    "split": "test",
+    "question": "is respiratory present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 91
+  },
+  {
+    "image_id": "caa5a9047f8b2249",
+    "split": "test",
+    "question": "does cm show white sponge nevus?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 92
+  },
+  {
+    "image_id": "e779c7f0fe6a82a7",
+    "split": "test",
+    "question": "is the transmural light area in the posterolateral left ventricle caused by streptococcus viridans on a previously myxomatous mitral valve?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 93
+  },
+  {
+    "image_id": "a6720e46ee4eb8de",
+    "split": "test",
+    "question": "does gangrene toe in infant stain gram negative bacteria?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 94
+  },
+  {
+    "image_id": "a9591774b2df8b6b",
+    "split": "test",
+    "question": "does this image show hematopoietic bone marrow defect?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 95
+  },
+  {
+    "image_id": "fc7c3f1dd21660ea",
+    "split": "test",
+    "question": "is endocrine present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 96
+  },
+  {
+    "image_id": "3bd13443b2d6d660",
+    "split": "test",
+    "question": "does this image show normal prostate?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 97
+  },
+  {
+    "image_id": "a4a9988fd56991b8",
+    "split": "test",
+    "question": "is there inflammatory response from the margins?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 98
+  },
+  {
+    "image_id": "e40cc02e942ac059",
+    "split": "test",
+    "question": "is a subnodule infiltrated by chronic inflammatory cells?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 99
+  },
+  {
+    "image_id": "a742523f1d541bbc",
+    "split": "test",
+    "question": "is nodule present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 100
+  },
+  {
+    "image_id": "18cb694e3bb02be5",
+    "split": "test",
+    "question": "does lymphoblastic lymphoma show liver, echinococcal cysts echinococcus, hydatidosis ; hydatid disease, hydatid cyst disease?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 101
+  },
+  {
+    "image_id": "a217e8410f4bcd06",
+    "split": "test",
+    "question": "is pulmonary osteoarthropathy present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 102
+  },
+  {
+    "image_id": "b460060b36b0ba36",
+    "split": "test",
+    "question": "is hemorrhagic corpus luteum present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 103
+  },
+  {
+    "image_id": "8af38e4e12f2c71a",
+    "split": "test",
+    "question": "does this image show necrotizing sialometaplasia?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 104
+  },
+  {
+    "image_id": "514fca65a0553e40",
+    "split": "test",
+    "question": "does this image show lung, bronchitis and oxygen toxicity with hyaline membranes?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 105
+  },
+  {
+    "image_id": "92891b238ce906c9",
+    "split": "test",
+    "question": "is this present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 106
+  },
+  {
+    "image_id": "3b1f524e5fc96150",
+    "split": "test",
+    "question": "are aldactone bodies present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 107
+  },
+  {
+    "image_id": "8921e9874a940858",
+    "split": "test",
+    "question": "is respiratory present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 108
+  },
+  {
+    "image_id": "bc305f8bbbacdb69",
+    "split": "test",
+    "question": "does this image show intestine, leiomyoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 109
+  },
+  {
+    "image_id": "cf1208796016c14f",
+    "split": "test",
+    "question": "does this image show squamous metaplasia, renal pelvis due to nephrolithiasis?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 110
+  },
+  {
+    "image_id": "b5b4797d2ec1780e",
+    "split": "test",
+    "question": "is there progressive condensation of the nuclear chromatin which is eventually extruded from the cell at the late erythroblast stage?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 111
+  },
+  {
+    "image_id": "6de75b179fc599e6",
+    "split": "test",
+    "question": "is breast present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 112
+  },
+  {
+    "image_id": "2a4510effc823ae9",
+    "split": "test",
+    "question": "is foot present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 113
+  },
+  {
+    "image_id": "423cf1ad67cd92b2",
+    "split": "test",
+    "question": "does acid show gram negative septicemia due to scalp electrode in a neonate?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 114
+  },
+  {
+    "image_id": "9abfef6e9542e8c9",
+    "split": "test",
+    "question": "is mononuclear inflammatory cell infiltrate present in subepithelial and perimuscular layers?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 115
+  },
+  {
+    "image_id": "2beddf8fe2b2bb21",
+    "split": "test",
+    "question": "is spina bifida present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 116
+  },
+  {
+    "image_id": "8ee9b488d063bbc8",
+    "split": "test",
+    "question": "is traumatic rupture present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 117
+  },
+  {
+    "image_id": "b31311d43c8160ad",
+    "split": "test",
+    "question": "is ovary present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 118
+  },
+  {
+    "image_id": "81649ab860fcbe09",
+    "split": "test",
+    "question": "is cachexia present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 119
+  },
+  {
+    "image_id": "f6dcaefd08c6b30f",
+    "split": "test",
+    "question": "is cortical nodule present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 120
+  },
+  {
+    "image_id": "050ad3ea6cf8da24",
+    "split": "test",
+    "question": "is varices present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 121
+  },
+  {
+    "image_id": "994872c56513b0f1",
+    "split": "test",
+    "question": "does this image show x-ray chest well shown left hilar mass tumor in hilar node?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 122
+  },
+  {
+    "image_id": "37fc0818e374cd8d",
+    "split": "test",
+    "question": "is malignant lymphoma present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 123
+  },
+  {
+    "image_id": "8dcbbc938afa139a",
+    "split": "test",
+    "question": "are immature myeloid cells present along with a dominant polyp (right)?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 124
+  },
+  {
+    "image_id": "5805e48df6157f71",
+    "split": "test",
+    "question": "is supernumerary digits induced discoloration?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 125
+  },
+  {
+    "image_id": "ee34688d4c671438",
+    "split": "test",
+    "question": "has the nucleus clumped chromatin?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 126
+  },
+  {
+    "image_id": "9566d13a6796c067",
+    "split": "test",
+    "question": "is hematologic present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 127
+  },
+  {
+    "image_id": "dc48e2e9e7df349f",
+    "split": "test",
+    "question": "is normal ovary present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 128
+  },
+  {
+    "image_id": "880148a1ba3a7fc0",
+    "split": "test",
+    "question": "does pierre robin sndrome show hepatocellular carcinoma, hepatitis c positive?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 129
+  },
+  {
+    "image_id": "0a4b1d0a0e983f27",
+    "split": "test",
+    "question": "are the pattern of staining of anti-centromere antibodies filled with a characteristic foamy acellular exudate?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 130
+  },
+  {
+    "image_id": "aa0baa8f70852206",
+    "split": "test",
+    "question": "is female reproductive present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 131
+  },
+  {
+    "image_id": "63eeecff016084c5",
+    "split": "test",
+    "question": "does feet show vaginal herpes?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 132
+  },
+  {
+    "image_id": "65d557958a1020c5",
+    "split": "test",
+    "question": "is mesentery present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 133
+  },
+  {
+    "image_id": "051d20763b041d63",
+    "split": "test",
+    "question": "does granulomata slide show tracheotomy site, granulation tissue?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 134
+  },
+  {
+    "image_id": "1f9a79c99a9047f4",
+    "split": "test",
+    "question": "is joints present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 135
+  },
+  {
+    "image_id": "427ed340ae209f1a",
+    "split": "test",
+    "question": "is female reproductive present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 136
+  },
+  {
+    "image_id": "374333335d543d43",
+    "split": "test",
+    "question": "is musculoskeletal present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 137
+  },
+  {
+    "image_id": "806b9c55c4d3a2d3",
+    "split": "test",
+    "question": "is choanal patency present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 138
+  },
+  {
+    "image_id": "202ef5c1268a852f",
+    "split": "test",
+    "question": "are organisms easily evident?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 139
+  },
+  {
+    "image_id": "16e405931d11ebef",
+    "split": "test",
+    "question": "does c, x-ray crystallography and infra-red spectroscopy show fibrils having cross -- pleated sheet configuration which produces periodicity that gives the characteristic staining properties of amyloid with congo red and birefringence under polarising mic",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 140
+  },
+  {
+    "image_id": "3d166b20f52a5089",
+    "split": "test",
+    "question": "is thymus present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 141
+  },
+  {
+    "image_id": "357e56c4c0ed97d9",
+    "split": "test",
+    "question": "does anencephaly show view of petrous portion temporal bone rather close-up 22yo man 37 foot fall?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 142
+  },
+  {
+    "image_id": "3b1f524e5fc96150",
+    "split": "test",
+    "question": "are extremities present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 143
+  },
+  {
+    "image_id": "e64566ed95846332",
+    "split": "test",
+    "question": "does this image show x-ray postmortdissected arteries extensive lesions?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 144
+  },
+  {
+    "image_id": "a6765d02eed60183",
+    "split": "test",
+    "question": "does adenoma sebaceum enlarge white node with focal necrosis quite good?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 145
+  },
+  {
+    "image_id": "d3233f6ed3bab52d",
+    "split": "test",
+    "question": "is hepatobiliary present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 146
+  },
+  {
+    "image_id": "33ce72cf545cf67b",
+    "split": "test",
+    "question": "do skin stem cells show preserved outlines with loss of nuclei?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 147
+  },
+  {
+    "image_id": "617c96c62679f497",
+    "split": "test",
+    "question": "is kidney present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 148
+  },
+  {
+    "image_id": "e197cb031eef5a67",
+    "split": "test",
+    "question": "does this image show herpes zoster?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 149
+  },
+  {
+    "image_id": "ac27469609e9dbe8",
+    "split": "test",
+    "question": "is intraductal papillomatosis present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 150
+  },
+  {
+    "image_id": "6e728815fcb6f7e2",
+    "split": "test",
+    "question": "is endocrine present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 151
+  },
+  {
+    "image_id": "fcbc33929fe4ca97",
+    "split": "test",
+    "question": "is umbilical cord present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 152
+  },
+  {
+    "image_id": "5bbf19dda02248af",
+    "split": "test",
+    "question": "does typical tuberculous exudate show adrenal, pheochromocytoma?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 153
+  },
+  {
+    "image_id": "f6a302f7196ae3c3",
+    "split": "test",
+    "question": "is a partly formed unerupted tooth also seen in the wall?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 154
+  },
+  {
+    "image_id": "58c6a5ceb9c560bb",
+    "split": "test",
+    "question": "does female reproductive show cystadenoma?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 155
+  },
+  {
+    "image_id": "43973ca1ced0a169",
+    "split": "test",
+    "question": "is bone marrow present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 156
+  },
+  {
+    "image_id": "2403690412370728",
+    "split": "test",
+    "question": "does peritoneum show brain, cryptococcal meningitis?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 157
+  },
+  {
+    "image_id": "838d5da5aea082bf",
+    "split": "test",
+    "question": "is this image present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 158
+  },
+  {
+    "image_id": "8a2f5512bdcb25b1",
+    "split": "test",
+    "question": "is amyloid angiopathy r. endocrine present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 159
+  },
+  {
+    "image_id": "6c942da0724437fc",
+    "split": "test",
+    "question": "is the unknown origin in mandible present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 160
+  },
+  {
+    "image_id": "8d77e4dbe80cbb1a",
+    "split": "test",
+    "question": "do the congophilic areas show apple-green birefringence?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 161
+  },
+  {
+    "image_id": "1828a0918afa56f9",
+    "split": "test",
+    "question": "is hepatobiliary present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 162
+  },
+  {
+    "image_id": "ebecd952e26122bc",
+    "split": "test",
+    "question": "is benign hyperplasia present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 163
+  },
+  {
+    "image_id": "0007a4f0bcd166b9",
+    "split": "test",
+    "question": "is female reproductive present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 164
+  },
+  {
+    "image_id": "48505fc2a0a44a0d",
+    "split": "test",
+    "question": "does the acute t cell-mediated rejection stain show c4d deposition in peritubular capillaries and a glomerulus?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 165
+  },
+  {
+    "image_id": "b30f4815d02ecedb",
+    "split": "test",
+    "question": "do some of the whorls contain psammoma bodies?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 166
+  },
+  {
+    "image_id": "58c6a5ceb9c560bb",
+    "split": "test",
+    "question": "does this image show cystadenoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 167
+  },
+  {
+    "image_id": "d5f3e10662589b0c",
+    "split": "test",
+    "question": "does lesion of myocytolysis show skin, kaposis 's sarcoma?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 168
+  },
+  {
+    "image_id": "769b9de7dcbae564",
+    "split": "test",
+    "question": "is lesion present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 169
+  },
+  {
+    "image_id": "44654ed50a0a8733",
+    "split": "test",
+    "question": "is pancreas present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 170
+  },
+  {
+    "image_id": "875dd278eba94ca0",
+    "split": "test",
+    "question": "is adenocarcinoma present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 171
+  },
+  {
+    "image_id": "91ec292d6f9bbc33",
+    "split": "test",
+    "question": "does this myoma show obviously greatly swollen and pale kidney?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 172
+  },
+  {
+    "image_id": "b31311d43c8160ad",
+    "split": "test",
+    "question": "was peritoneal surface of uterus and douglas pouch outstanding photo primary in the stomach this is true bilateral krukenberg?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 173
+  },
+  {
+    "image_id": "cf1208796016c14f",
+    "split": "test",
+    "question": "does this fixed tissue show squamous metaplasia, renal pelvis due to nephrolithiasis?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 174
+  },
+  {
+    "image_id": "8af38e4e12f2c71a",
+    "split": "test",
+    "question": "is gross present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 175
+  },
+  {
+    "image_id": "e3e3355cefee37e0",
+    "split": "test",
+    "question": "is fetus developing very early present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 176
+  },
+  {
+    "image_id": "655087c83c9584e1",
+    "split": "test",
+    "question": "is thymus present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 177
+  },
+  {
+    "image_id": "72ad038819e23b77",
+    "split": "test",
+    "question": "does there show complete replacement of virtually all glomeruli by blue-staining collagen?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 178
+  },
+  {
+    "image_id": "6f9ab28364728ba0",
+    "split": "test",
+    "question": "does close-up of lesion show liver, cholestasis and cirrhosis in a patient with cystic fibrosis?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 179
+  },
+  {
+    "image_id": "5df4e59f0e30dec3",
+    "split": "test",
+    "question": "is the cyst wall beginning of reactive woven bone formation by the periosteum?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 180
+  },
+  {
+    "image_id": "e51086eeaeeba89f",
+    "split": "test",
+    "question": "do metastatic lung carcinoma burn?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 181
+  },
+  {
+    "image_id": "3cd91dc7aab00af6",
+    "split": "test",
+    "question": "does lymph node show verruca vulgaris?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 182
+  },
+  {
+    "image_id": "427ed340ae209f1a",
+    "split": "test",
+    "question": "is uterus present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 183
+  },
+  {
+    "image_id": "b78ad8c277f1cc02",
+    "split": "test",
+    "question": "is metastatic carcinoma oat cell present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 184
+  },
+  {
+    "image_id": "01a2156e3e615a51",
+    "split": "test",
+    "question": "does fetus developing very early show kidney, adult polycystic kidney?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 185
+  },
+  {
+    "image_id": "cbf2c9406761c7c7",
+    "split": "test",
+    "question": "are methylation of particular histone residues illustrated?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 186
+  },
+  {
+    "image_id": "4b5bae766bf89949",
+    "split": "test",
+    "question": "is hodgkins disease present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 187
+  },
+  {
+    "image_id": "c7c8b57c2a1dadda",
+    "split": "test",
+    "question": "is cardiovascular present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 188
+  },
+  {
+    "image_id": "82aec13b1bcb0a31",
+    "split": "test",
+    "question": "is oral present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 189
+  },
+  {
+    "image_id": "92a5cac9636f885a",
+    "split": "test",
+    "question": "does high magnification surround the neoplastic follicles?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 190
+  },
+  {
+    "image_id": "aa888954c5beb3a5",
+    "split": "test",
+    "question": "does this image show sjogrens syndrome?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 191
+  },
+  {
+    "image_id": "a6720e46ee4eb8de",
+    "split": "test",
+    "question": "does gram stain gram negative bacteria?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 192
+  },
+  {
+    "image_id": "71229d1d501ebf6a",
+    "split": "test",
+    "question": "does this image show very good example associated with tuberous sclerosis?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 193
+  },
+  {
+    "image_id": "0cf2db57dd4fb308",
+    "split": "test",
+    "question": "does muscle show kidney, adult polycystic kidney?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 194
+  },
+  {
+    "image_id": "18394e76ffe50d79",
+    "split": "test",
+    "question": "is angiogram present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 195
+  },
+  {
+    "image_id": "9049ac476c3e035e",
+    "split": "test",
+    "question": "does this image show saggital section typical do not know history but probably breast lesion?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 196
+  },
+  {
+    "image_id": "1672af43206e495c",
+    "split": "test",
+    "question": "does this result in spherical contour and small size so as to contain the given volume of haemoglobin in the deformed red cell?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 197
+  },
+  {
+    "image_id": "c53a9b9bb9e2adb2",
+    "split": "test",
+    "question": "is prostate present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 198
+  },
+  {
+    "image_id": "e98ef2b320a5532e",
+    "split": "test",
+    "question": "does pbf show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 199
+  },
+  {
+    "image_id": "227efc7f6efaa500",
+    "split": "test",
+    "question": "is nervous present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 200
+  },
+  {
+    "image_id": "49be6c28710ae879",
+    "split": "test",
+    "question": "is diffuse hyperplasia of the adrenal gland contrasted with a normal adrenal gland?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 201
+  },
+  {
+    "image_id": "ec04f7e1c9daf14e",
+    "split": "test",
+    "question": "does exposure show autoimmune hepatitis?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 202
+  },
+  {
+    "image_id": "9554aa77abc661aa",
+    "split": "test",
+    "question": "is abdomen present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 203
+  },
+  {
+    "image_id": "5cc37f6f9a69d219",
+    "split": "test",
+    "question": "is cachexia present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 204
+  },
+  {
+    "image_id": "8badf0c5b62fe92e",
+    "split": "test",
+    "question": "does squamous cell carcinoma, lip remote, show close-up view of hemorrhagic excavation quite good?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 205
+  },
+  {
+    "image_id": "e168af0d7e4a6cec",
+    "split": "test",
+    "question": "are the cytoplasm normocellular?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 206
+  },
+  {
+    "image_id": "ed39537677ff790d",
+    "split": "test",
+    "question": "do acute epididymitis contain amyloid, visible here as homogeneous extracellular material, derived from calcitonin molecules secreted by the neoplastic cells?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 207
+  },
+  {
+    "image_id": "3700c2718b4261e2",
+    "split": "test",
+    "question": "is hand present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 208
+  },
+  {
+    "image_id": "add7036af640e170",
+    "split": "test",
+    "question": "does this image show coronary artery atherosclerosis diagram?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 209
+  },
+  {
+    "image_id": "55b7ba741408cb2c",
+    "split": "test",
+    "question": "is hand present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 210
+  },
+  {
+    "image_id": "bcb3282129ee0858",
+    "split": "test",
+    "question": "is lesion present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 211
+  },
+  {
+    "image_id": "d8e1c733e2a507c2",
+    "split": "test",
+    "question": "is necrotic and ulcerated centers present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 212
+  },
+  {
+    "image_id": "8412afec90a5d054",
+    "split": "test",
+    "question": "do the nuclei show granular debris?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 213
+  },
+  {
+    "image_id": "af0d88bcf303fc8c",
+    "split": "test",
+    "question": "does the cyst wall show presence of loculi containing gelatinous mucoid material?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 214
+  },
+  {
+    "image_id": "1e11d19330bd796a",
+    "split": "test",
+    "question": "is subdiaphragmatic abscess present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 215
+  },
+  {
+    "image_id": "bc10b703f46668f4",
+    "split": "test",
+    "question": "does this image show kidney, thickened and hyalinized basement membranes due to diabetes mellitus, pas?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 216
+  },
+  {
+    "image_id": "69cab5d3e88eb81e",
+    "split": "test",
+    "question": "is node metastases present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 217
+  },
+  {
+    "image_id": "28a7cb23b112cae1",
+    "split": "test",
+    "question": "does this image show renal pelvis, squamous metaplasia due to chronic urolithiasis?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 218
+  },
+  {
+    "image_id": "e63233adc997ad06",
+    "split": "test",
+    "question": "does infant body show heart, polyarteritis nodosa?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 219
+  },
+  {
+    "image_id": "7f09306a62e1b1ea",
+    "split": "test",
+    "question": "does this image show acute inflammation, rolling leukocytes polymorphonuclear neutrophils?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 220
+  },
+  {
+    "image_id": "e4697ad57ac592bd",
+    "split": "test",
+    "question": "is notochord present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 221
+  },
+  {
+    "image_id": "f3e6e7b830988120",
+    "split": "test",
+    "question": "is liver present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 222
+  },
+  {
+    "image_id": "bf9b45ef007db634",
+    "split": "test",
+    "question": "does this image show vertebral column with well shown gross lesions?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 223
+  },
+  {
+    "image_id": "2192e0b40ec66286",
+    "split": "test",
+    "question": "is adrenal present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 224
+  },
+  {
+    "image_id": "aa0baa8f70852206",
+    "split": "test",
+    "question": "is uterus present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 225
+  },
+  {
+    "image_id": "a2ba00ffe2c09126",
+    "split": "test",
+    "question": "does this image show lymph node, cryptococcosis?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 226
+  },
+  {
+    "image_id": "b5f2198f6b193667",
+    "split": "test",
+    "question": "is malignant thymoma present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 227
+  },
+  {
+    "image_id": "2983bbc8e6e85125",
+    "split": "test",
+    "question": "does this image show typical cells with some pleomorphism suspicious for multiple myeloma source unknown?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 228
+  },
+  {
+    "image_id": "f6dcaefd08c6b30f",
+    "split": "test",
+    "question": "is side present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 229
+  },
+  {
+    "image_id": "9049ac476c3e035e",
+    "split": "test",
+    "question": "do saggital section typical not know history but probably breast lesion?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 230
+  },
+  {
+    "image_id": "617c96c62679f497",
+    "split": "test",
+    "question": "does lymphangiomatosis generalized show single large lesion quite good?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 231
+  },
+  {
+    "image_id": "13e1d959da78dd98",
+    "split": "test",
+    "question": "does this image show close-up of typical lesions perspective of elevated pasted on lesions is well shown?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 232
+  },
+  {
+    "image_id": "85ea5a3d5e732620",
+    "split": "test",
+    "question": "is there acute inflammatory infiltrate at the periphery of the infarct?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 233
+  },
+  {
+    "image_id": "c4d9570eb3ff6399",
+    "split": "test",
+    "question": "does this image show typical lesion in small artery just outside capsule?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 234
+  },
+  {
+    "image_id": "0f3a8c6abc5f7937",
+    "split": "test",
+    "question": "does this image show lung, pneumocystis pneumonia?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 235
+  },
+  {
+    "image_id": "dbdc1b4dac32ad30",
+    "split": "test",
+    "question": "does this image show esophagus, leiomyoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 236
+  },
+  {
+    "image_id": "3d166b20f52a5089",
+    "split": "test",
+    "question": "is malignant thymoma present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 237
+  },
+  {
+    "image_id": "7eb03eb1066c0d4d",
+    "split": "test",
+    "question": "does sickle cell disease show pancreas, thrombi and hemorrhage due to disseminated intravascular coagulation dic?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 238
+  },
+  {
+    "image_id": "041ec1011fed9906",
+    "split": "test",
+    "question": "is purulent sinusitis present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 239
+  },
+  {
+    "image_id": "c37ff50625bf47ca",
+    "split": "test",
+    "question": "does this image show two basophilic bodies and periarterial fibrosis excellent example of this rarely seen lupus lesion?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 240
+  },
+  {
+    "image_id": "2380d0787616cb08",
+    "split": "test",
+    "question": "does left ventricle hypertrophy show lymph node, mycobacterium avium-intracellularae?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 241
+  },
+  {
+    "image_id": "0b6f0a7c4497a1cc",
+    "split": "test",
+    "question": "does this image show liver, normal?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 242
+  },
+  {
+    "image_id": "0bd8e6f6ba32dbef",
+    "split": "test",
+    "question": "is fibrinous peritonitis present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 243
+  },
+  {
+    "image_id": "b29b933f0bc40a31",
+    "split": "test",
+    "question": "is female reproductive present?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 244
+  },
+  {
+    "image_id": "2de105edd511dddb",
+    "split": "test",
+    "question": "are slices of liver and spleen typical tuberculous exudate is present on capsule of liver and spleen present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 245
+  },
+  {
+    "image_id": "6824efed7dc7f4db",
+    "split": "test",
+    "question": "does this image show proximal tubule and fenestrated capillary can be used to illustrate capillary epithelial cell relations and functions?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 246
+  },
+  {
+    "image_id": "68898802c6f33ad7",
+    "split": "test",
+    "question": "is capillary present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 247
+  },
+  {
+    "image_id": "706377a4449fb554",
+    "split": "test",
+    "question": "does this image show opened muscle probably psoas natural color large ovoid typical sarcoma?",
+    "answer": "yes",
+    "type": "closed",
+    "qid": 248
+  },
+  {
+    "image_id": "6be9fcd85f3b59ea",
+    "split": "test",
+    "question": "is yellow color present?",
+    "answer": "no",
+    "type": "closed",
+    "qid": 249
+  },
+  {
+    "image_id": "e486c98f10669fba",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "excellent for starry sky appearance but not the best histology source",
+    "type": "open",
+    "qid": 250
+  },
+  {
+    "image_id": "7c6b0027e8e03f7a",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "endocrine",
+    "type": "open",
+    "qid": 251
+  },
+  {
+    "image_id": "92891b238ce906c9",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "skeletal muscle",
+    "type": "open",
+    "qid": 252
+  },
+  {
+    "image_id": "da0db4653f5d31ca",
+    "split": "test",
+    "question": "how many glomerulosa does this image show pigment in area of?",
+    "answer": "zona",
+    "type": "open",
+    "qid": 253
+  },
+  {
+    "image_id": "3a876f70e5a85fd2",
+    "split": "test",
+    "question": "what is the end of the long bone expanded in?",
+    "answer": "region of epiphysis",
+    "type": "open",
+    "qid": 254
+  },
+  {
+    "image_id": "81649ab860fcbe09",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 255
+  },
+  {
+    "image_id": "bae20d9fc825615a",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "respiratory",
+    "type": "open",
+    "qid": 256
+  },
+  {
+    "image_id": "dbd44aa043580600",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "neurofibrillary change",
+    "type": "open",
+    "qid": 257
+  },
+  {
+    "image_id": "6de75b179fc599e6",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "breast",
+    "type": "open",
+    "qid": 258
+  },
+  {
+    "image_id": "64a61e2b580da932",
+    "split": "test",
+    "question": "where is this part in the figure?",
+    "answer": "endocrine system",
+    "type": "open",
+    "qid": 259
+  },
+  {
+    "image_id": "6824efed7dc7f4db",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "proximal tubule and fenestrated capillary can be used to illustrate capillary epithelial cell relations and functions",
+    "type": "open",
+    "qid": 260
+  },
+  {
+    "image_id": "bf87ec08d56dde8c",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "peritoneum",
+    "type": "open",
+    "qid": 261
+  },
+  {
+    "image_id": "29f0955bc5784120",
+    "split": "test",
+    "question": "what does typical tuberculous granuloma show?",
+    "answer": "an area of central necrosis",
+    "type": "open",
+    "qid": 262
+  },
+  {
+    "image_id": "9695078589fd2295",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hepatobiliary",
+    "type": "open",
+    "qid": 263
+  },
+  {
+    "image_id": "f6dcaefd08c6b30f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "metastatic carcinoma",
+    "type": "open",
+    "qid": 264
+  },
+  {
+    "image_id": "0007a4f0bcd166b9",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "female reproductive",
+    "type": "open",
+    "qid": 265
+  },
+  {
+    "image_id": "573d653c7c919252",
+    "split": "test",
+    "question": "what shows failure of normal differentiation, marked nuclear and cellular pleomorphism, and numerous mitotic figures extending toward the surface?",
+    "answer": "high-power view of another region",
+    "type": "open",
+    "qid": 266
+  },
+  {
+    "image_id": "45bab6cdca35da05",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "thymus",
+    "type": "open",
+    "qid": 267
+  },
+  {
+    "image_id": "48b3300261231fdd",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "parathyroid adenoma",
+    "type": "open",
+    "qid": 268
+  },
+  {
+    "image_id": "4b5bae766bf89949",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "lymph node",
+    "type": "open",
+    "qid": 269
+  },
+  {
+    "image_id": "f0459074dc057149",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 270
+  },
+  {
+    "image_id": "28564c4b5c81b27b",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "skin",
+    "type": "open",
+    "qid": 271
+  },
+  {
+    "image_id": "1f9a79c99a9047f4",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "appears fixed lesions show well",
+    "type": "open",
+    "qid": 272
+  },
+  {
+    "image_id": "3626992f8ce468d6",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "joints",
+    "type": "open",
+    "qid": 273
+  },
+  {
+    "image_id": "6fae7875d7db2dae",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "bone marrow",
+    "type": "open",
+    "qid": 274
+  },
+  {
+    "image_id": "3b1f524e5fc96150",
+    "split": "test",
+    "question": "what are too short?",
+    "answer": "renal polycystic disease legs",
+    "type": "open",
+    "qid": 275
+  },
+  {
+    "image_id": "083579f198e46812",
+    "split": "test",
+    "question": "what are large, with round to convoluted nuclei having high n/c ratio and no cytoplasmic granularity?",
+    "answer": "the cells",
+    "type": "open",
+    "qid": 276
+  },
+  {
+    "image_id": "6fae7875d7db2dae",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "acute myelogenous leukemia",
+    "type": "open",
+    "qid": 277
+  },
+  {
+    "image_id": "e168af0d7e4a6cec",
+    "split": "test",
+    "question": "what are the capillary walls diffusely thickened due to?",
+    "answer": "duplication of the gbm",
+    "type": "open",
+    "qid": 278
+  },
+  {
+    "image_id": "8d91cf02685b38cd",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "metastatic lung carcinoma",
+    "type": "open",
+    "qid": 279
+  },
+  {
+    "image_id": "ee7d5e55f904793a",
+    "split": "test",
+    "question": "what had colon carcinoma?",
+    "answer": "section through thyroid and trachea",
+    "type": "open",
+    "qid": 280
+  },
+  {
+    "image_id": "0a156783022ba103",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 281
+  },
+  {
+    "image_id": "2d4acfe27589b591",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 282
+  },
+  {
+    "image_id": "1ad78b0313324dc6",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 283
+  },
+  {
+    "image_id": "2ff5127b9dc4f292",
+    "split": "test",
+    "question": "where is this part in?",
+    "answer": "spleen",
+    "type": "open",
+    "qid": 284
+  },
+  {
+    "image_id": "ccdf49cb14a11c33",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "gastrointestinal",
+    "type": "open",
+    "qid": 285
+  },
+  {
+    "image_id": "faf23c83e2f3f2b3",
+    "split": "test",
+    "question": "what is a thymus?",
+    "answer": "this",
+    "type": "open",
+    "qid": 286
+  },
+  {
+    "image_id": "71229d1d501ebf6a",
+    "split": "test",
+    "question": "what is very good example associated?",
+    "answer": "with tuberous sclerosis",
+    "type": "open",
+    "qid": 287
+  },
+  {
+    "image_id": "9720cde172f693b2",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "iron stain excellent example source unknown",
+    "type": "open",
+    "qid": 288
+  },
+  {
+    "image_id": "f0665d7ee51f7aa1",
+    "split": "test",
+    "question": "what does ulceration look?",
+    "answer": "like pyoderma gangrenosum",
+    "type": "open",
+    "qid": 289
+  },
+  {
+    "image_id": "3a81c1042f1c4021",
+    "split": "test",
+    "question": "where is this area in the body?",
+    "answer": "breast",
+    "type": "open",
+    "qid": 290
+  },
+  {
+    "image_id": "951220cff21d1b9e",
+    "split": "test",
+    "question": "what is the color of the firm areas with base on the pleura?",
+    "answer": "dark tan",
+    "type": "open",
+    "qid": 291
+  },
+  {
+    "image_id": "aa888954c5beb3a5",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 292
+  },
+  {
+    "image_id": "a156c7850f27c29d",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 293
+  },
+  {
+    "image_id": "a697b75ecb844602",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "abdominal aorta saccular aneurysm",
+    "type": "open",
+    "qid": 294
+  },
+  {
+    "image_id": "ccb8bbb5151bf054",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 295
+  },
+  {
+    "image_id": "cf69433cc6c91656",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "bone, calvarium",
+    "type": "open",
+    "qid": 296
+  },
+  {
+    "image_id": "f0665d7ee51f7aa1",
+    "split": "test",
+    "question": "how does view of thighs and legs at autopsy ecchymose?",
+    "answer": "with central necrosis",
+    "type": "open",
+    "qid": 297
+  },
+  {
+    "image_id": "06bbfff20df87279",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "intestine",
+    "type": "open",
+    "qid": 298
+  },
+  {
+    "image_id": "a433c606f38c3ccc",
+    "split": "test",
+    "question": "what is thickened?",
+    "answer": "wall of intestine in the area of narrowed lumen",
+    "type": "open",
+    "qid": 299
+  },
+  {
+    "image_id": "b1dfd5203a2759ed",
+    "split": "test",
+    "question": "what is congestive heart failure , left?",
+    "answer": "ventricular dilatation",
+    "type": "open",
+    "qid": 300
+  },
+  {
+    "image_id": "3d3f04ccf56e901f",
+    "split": "test",
+    "question": "what is small (700 g), bile-stained, soft, and congested?",
+    "answer": "the liver",
+    "type": "open",
+    "qid": 301
+  },
+  {
+    "image_id": "ee7d5e55f904793a",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "thyroid",
+    "type": "open",
+    "qid": 302
+  },
+  {
+    "image_id": "0aa7bf3a1b6d2569",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "hepatitis b virus",
+    "type": "open",
+    "qid": 303
+  },
+  {
+    "image_id": "e8f1b31ce18400ab",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hematologic",
+    "type": "open",
+    "qid": 304
+  },
+  {
+    "image_id": "e63233adc997ad06",
+    "split": "test",
+    "question": "where is this from?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 305
+  },
+  {
+    "image_id": "8a2f5512bdcb25b1",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "laceration",
+    "type": "open",
+    "qid": 306
+  },
+  {
+    "image_id": "2192e0b40ec66286",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "carcinoma metastatic lung",
+    "type": "open",
+    "qid": 307
+  },
+  {
+    "image_id": "600701c3051dc540",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "blood",
+    "type": "open",
+    "qid": 308
+  },
+  {
+    "image_id": "2de105edd511dddb",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hand",
+    "type": "open",
+    "qid": 309
+  },
+  {
+    "image_id": "573b64bef362864d",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "fibroblasts in adventitia of monkey basilar artery",
+    "type": "open",
+    "qid": 310
+  },
+  {
+    "image_id": "5f43f0a316847a91",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "chronic myelogenous leukemia",
+    "type": "open",
+    "qid": 311
+  },
+  {
+    "image_id": "ec32c66df4668222",
+    "split": "test",
+    "question": "what shows atrophy of some tubules and dilatation of others which contain colloid casts thyroidisation?",
+    "answer": "scarred area",
+    "type": "open",
+    "qid": 312
+  },
+  {
+    "image_id": "d76ba4ddb7e9de83",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "matted and fused periaortic nodes with hemorrhagic necrosis good example",
+    "type": "open",
+    "qid": 313
+  },
+  {
+    "image_id": "ebcf275d6c97a585",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 314
+  },
+  {
+    "image_id": "ff62be540dba72c8",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "skin",
+    "type": "open",
+    "qid": 315
+  },
+  {
+    "image_id": "5e717a10af1fa76e",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 316
+  },
+  {
+    "image_id": "9e2beacb9b921c84",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "lymph node",
+    "type": "open",
+    "qid": 317
+  },
+  {
+    "image_id": "bd2a1e9bd453ccd8",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "peritoneum",
+    "type": "open",
+    "qid": 318
+  },
+  {
+    "image_id": "0a156783022ba103",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "pericarditis",
+    "type": "open",
+    "qid": 319
+  },
+  {
+    "image_id": "98039b0ce7a1cfe4",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "kidney",
+    "type": "open",
+    "qid": 320
+  },
+  {
+    "image_id": "f6dcaefd08c6b30f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "endocrine",
+    "type": "open",
+    "qid": 321
+  },
+  {
+    "image_id": "003aea9e335c15f2",
+    "split": "test",
+    "question": "what shows mesangial cell proliferation, basement membrane duplication, leukocyte infiltration, and accentuation of lobular architecture?",
+    "answer": "membranoproliferative glomerulonephritis (mpgn)",
+    "type": "open",
+    "qid": 322
+  },
+  {
+    "image_id": "8d91cf02685b38cd",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "dr garcia tumors b4",
+    "type": "open",
+    "qid": 323
+  },
+  {
+    "image_id": "45bab6cdca35da05",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "malignant thymoma",
+    "type": "open",
+    "qid": 324
+  },
+  {
+    "image_id": "6e56aaa1b9c91920",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hematologic",
+    "type": "open",
+    "qid": 325
+  },
+  {
+    "image_id": "bb82116975688103",
+    "split": "test",
+    "question": "where is this part in the figure?",
+    "answer": "endocrine system",
+    "type": "open",
+    "qid": 326
+  },
+  {
+    "image_id": "fec57bf68a5141f7",
+    "split": "test",
+    "question": "what left was patent hemisection of nose?",
+    "answer": "right side atresia",
+    "type": "open",
+    "qid": 327
+  },
+  {
+    "image_id": "8a6cfa5f629b9460",
+    "split": "test",
+    "question": "what is prominent hooding with?",
+    "answer": "prolapse of the posterior mitral leaflet into the left atrium",
+    "type": "open",
+    "qid": 328
+  },
+  {
+    "image_id": "04c47f35cfd8982c",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "endocrine",
+    "type": "open",
+    "qid": 329
+  },
+  {
+    "image_id": "1d13efd1ac63049d",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "gastrointestinal",
+    "type": "open",
+    "qid": 330
+  },
+  {
+    "image_id": "f7c939503542c6cc",
+    "split": "test",
+    "question": "where does the trabecular bone forming the marrow space show?",
+    "answer": "at the margins",
+    "type": "open",
+    "qid": 331
+  },
+  {
+    "image_id": "3a973a421514077f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "intestine",
+    "type": "open",
+    "qid": 332
+  },
+  {
+    "image_id": "8aa53fa030391f26",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "club feet with marked talipes equinovarus",
+    "type": "open",
+    "qid": 333
+  },
+  {
+    "image_id": "d0dc0fb1491268d0",
+    "split": "test",
+    "question": "what shows the morphologic variant of rs cell seen more often in particular histologic type?",
+    "answer": "the inset on right side of each type",
+    "type": "open",
+    "qid": 334
+  },
+  {
+    "image_id": "6e5b255558ac5afe",
+    "split": "test",
+    "question": "what does the tumour show?",
+    "answer": "uniform cells having high mitotic rate",
+    "type": "open",
+    "qid": 335
+  },
+  {
+    "image_id": "d9953db0a70a41ef",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hematologic",
+    "type": "open",
+    "qid": 336
+  },
+  {
+    "image_id": "5afa589a620049b9",
+    "split": "test",
+    "question": "what is acute epididymitis caused by?",
+    "answer": "gonococcal infection",
+    "type": "open",
+    "qid": 337
+  },
+  {
+    "image_id": "8a2f5512bdcb25b1",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "laceration",
+    "type": "open",
+    "qid": 338
+  },
+  {
+    "image_id": "5ff16a4a3138433b",
+    "split": "test",
+    "question": "what are predominantly seen in lymph nodes and throughout lung parenchyma?",
+    "answer": "the lesions",
+    "type": "open",
+    "qid": 339
+  },
+  {
+    "image_id": "13e1d959da78dd98",
+    "split": "test",
+    "question": "what is well shown?",
+    "answer": "close-up of typical lesions perspective of elevated pasted on lesions",
+    "type": "open",
+    "qid": 340
+  },
+  {
+    "image_id": "ac3390e38f82b94b",
+    "split": "test",
+    "question": "what do peripheral blood film show?",
+    "answer": "marked neutrophilic leucocytosis accompanied with late precursors of myeloid series",
+    "type": "open",
+    "qid": 341
+  },
+  {
+    "image_id": "977c195d042b8ba2",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "lymph node",
+    "type": "open",
+    "qid": 342
+  },
+  {
+    "image_id": "63d5b086fda355b0",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 343
+  },
+  {
+    "image_id": "994872c56513b0f1",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "metastatic malignant ependymoma",
+    "type": "open",
+    "qid": 344
+  },
+  {
+    "image_id": "b1bb0b4dcbda4290",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "normal liver",
+    "type": "open",
+    "qid": 345
+  },
+  {
+    "image_id": "e64566ed95846332",
+    "split": "test",
+    "question": "where is this from?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 346
+  },
+  {
+    "image_id": "ee7d5e55f904793a",
+    "split": "test",
+    "question": "where does this belong to?",
+    "answer": "endocrine system",
+    "type": "open",
+    "qid": 347
+  },
+  {
+    "image_id": "b31311d43c8160ad",
+    "split": "test",
+    "question": "what was in the stomach this is true bilateral krukenberg?",
+    "answer": "peritoneal surface of uterus and douglas pouch outstanding photo primary",
+    "type": "open",
+    "qid": 348
+  },
+  {
+    "image_id": "ee599071c81607ef",
+    "split": "test",
+    "question": "what has folds?",
+    "answer": "outside adrenal capsule section",
+    "type": "open",
+    "qid": 349
+  },
+  {
+    "image_id": "6de75b179fc599e6",
+    "split": "test",
+    "question": "how does this image show metastatic choriocarcinoma?",
+    "answer": "with extensive vascularization",
+    "type": "open",
+    "qid": 350
+  },
+  {
+    "image_id": "4b819dff3915b580",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "soft tissue",
+    "type": "open",
+    "qid": 351
+  },
+  {
+    "image_id": "1aa82548e1c97c2e",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "skin",
+    "type": "open",
+    "qid": 352
+  },
+  {
+    "image_id": "1851bbb95b9d1665",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "close-up view of nodes with obvious metastatic lesions and anthracotic pigment apparently from apex right lung apparently lung primary",
+    "type": "open",
+    "qid": 353
+  },
+  {
+    "image_id": "ccb8bbb5151bf054",
+    "split": "test",
+    "question": "where is this area in the body?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 354
+  },
+  {
+    "image_id": "bb7968f02ac2a117",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "thorax",
+    "type": "open",
+    "qid": 355
+  },
+  {
+    "image_id": "565c288f59e55569",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "uterus",
+    "type": "open",
+    "qid": 356
+  },
+  {
+    "image_id": "3cab9e02b4ee53d0",
+    "split": "test",
+    "question": "where is this area in the body?",
+    "answer": "breast",
+    "type": "open",
+    "qid": 357
+  },
+  {
+    "image_id": "e197cb031eef5a67",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "herpes zoster",
+    "type": "open",
+    "qid": 358
+  },
+  {
+    "image_id": "a0197ead6bb2c346",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "close-up of collapsed vertebral body with tumor rather easily seen",
+    "type": "open",
+    "qid": 359
+  },
+  {
+    "image_id": "655087c83c9584e1",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "thymus",
+    "type": "open",
+    "qid": 360
+  },
+  {
+    "image_id": "ad9ef4d2a4e849b8",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "liver",
+    "type": "open",
+    "qid": 361
+  },
+  {
+    "image_id": "13fea06c5ee839ec",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hepatobiliary",
+    "type": "open",
+    "qid": 362
+  },
+  {
+    "image_id": "6bdbe93fcd81f735",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 363
+  },
+  {
+    "image_id": "3cab9e02b4ee53d0",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "breast",
+    "type": "open",
+    "qid": 364
+  },
+  {
+    "image_id": "56cb183c094e8c9c",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hepatobiliary",
+    "type": "open",
+    "qid": 365
+  },
+  {
+    "image_id": "cde353f52150ade8",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 366
+  },
+  {
+    "image_id": "2e56118c1ae7a114",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "endocrine",
+    "type": "open",
+    "qid": 367
+  },
+  {
+    "image_id": "6824efed7dc7f4db",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 368
+  },
+  {
+    "image_id": "a55480865b2bb2a5",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "gout",
+    "type": "open",
+    "qid": 369
+  },
+  {
+    "image_id": "6824efed7dc7f4db",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 370
+  },
+  {
+    "image_id": "f0497e7d96905f4f",
+    "split": "test",
+    "question": "how does this image show acute pancreatitis?",
+    "answer": "with fat necrosis",
+    "type": "open",
+    "qid": 371
+  },
+  {
+    "image_id": "8dcbbc938afa139a",
+    "split": "test",
+    "question": "what are hundreds of small colonic polyps present along with?",
+    "answer": "a dominant polyp",
+    "type": "open",
+    "qid": 372
+  },
+  {
+    "image_id": "f08ec19dceb54ce7",
+    "split": "test",
+    "question": "what do lateral view of infants head?",
+    "answer": "showing mandibular lesion",
+    "type": "open",
+    "qid": 373
+  },
+  {
+    "image_id": "5cd1d94208e9ba84",
+    "split": "test",
+    "question": "what is atherosclerosis left?",
+    "answer": "anterior descending coronary artery",
+    "type": "open",
+    "qid": 374
+  },
+  {
+    "image_id": "875dd278eba94ca0",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "adenocarcinoma",
+    "type": "open",
+    "qid": 375
+  },
+  {
+    "image_id": "3b1f524e5fc96150",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "six digits",
+    "type": "open",
+    "qid": 376
+  },
+  {
+    "image_id": "4b819dff3915b580",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "muscle",
+    "type": "open",
+    "qid": 377
+  },
+  {
+    "image_id": "be2729d1e1e8fca2",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "gout",
+    "type": "open",
+    "qid": 378
+  },
+  {
+    "image_id": "2bbed37d55fc930c",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "anencephaly",
+    "type": "open",
+    "qid": 379
+  },
+  {
+    "image_id": "06ffbd72368f426c",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "brain",
+    "type": "open",
+    "qid": 380
+  },
+  {
+    "image_id": "cde353f52150ade8",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "coronary artery",
+    "type": "open",
+    "qid": 381
+  },
+  {
+    "image_id": "17e50d331e488e9c",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "large and typically shaped old infarct but far from fibrotic",
+    "type": "open",
+    "qid": 382
+  },
+  {
+    "image_id": "6d2e391521f4ce28",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "multiple endocrine neoplasia type iib",
+    "type": "open",
+    "qid": 383
+  },
+  {
+    "image_id": "5ba320dd30d79401",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "collapsed vertebral body with obvious gray tumor tissue adjacent",
+    "type": "open",
+    "qid": 384
+  },
+  {
+    "image_id": "fcf522bee4c484ec",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "prostate",
+    "type": "open",
+    "qid": 385
+  },
+  {
+    "image_id": "e32bb535b02b4866",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "liver",
+    "type": "open",
+    "qid": 386
+  },
+  {
+    "image_id": "9c4e97ce86320716",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "cervix",
+    "type": "open",
+    "qid": 387
+  },
+  {
+    "image_id": "ea6bc7bdd8e1fd30",
+    "split": "test",
+    "question": "what are present?",
+    "answer": "extremities",
+    "type": "open",
+    "qid": 388
+  },
+  {
+    "image_id": "dbb7a2e80de03646",
+    "split": "test",
+    "question": "how is photo?",
+    "answer": "bloody",
+    "type": "open",
+    "qid": 389
+  },
+  {
+    "image_id": "c0bc5fbc75198460",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "osteoblastoma",
+    "type": "open",
+    "qid": 390
+  },
+  {
+    "image_id": "bb6a5fb8f3ffbb80",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "lung",
+    "type": "open",
+    "qid": 391
+  },
+  {
+    "image_id": "565c288f59e55569",
+    "split": "test",
+    "question": "where does this belong to?",
+    "answer": "female reproductive system",
+    "type": "open",
+    "qid": 392
+  },
+  {
+    "image_id": "c8c0cf41b58f7113",
+    "split": "test",
+    "question": "where is this part in the figure?",
+    "answer": "endocrine system",
+    "type": "open",
+    "qid": 393
+  },
+  {
+    "image_id": "8aa53fa030391f26",
+    "split": "test",
+    "question": "how does this image show club feet?",
+    "answer": "with marked talipes equinovarus",
+    "type": "open",
+    "qid": 394
+  },
+  {
+    "image_id": "1d009ecf15e0017a",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "basilar skull fracture",
+    "type": "open",
+    "qid": 395
+  },
+  {
+    "image_id": "0e7fb2111a7421af",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 396
+  },
+  {
+    "image_id": "350cc722b195f36b",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 397
+  },
+  {
+    "image_id": "9a8cdb3de8492954",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 398
+  },
+  {
+    "image_id": "b31311d43c8160ad",
+    "split": "test",
+    "question": "what was view of uterus tubes and ovaries showing large nodular metastatic tumor masses on ovaries and peritoneal surface of uterus and douglas pouch outstanding photo primary in this is true bilateral krukenberg?",
+    "answer": "in the stomach",
+    "type": "open",
+    "qid": 399
+  },
+  {
+    "image_id": "99874e178b0180be",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "multiple myeloma",
+    "type": "open",
+    "qid": 400
+  },
+  {
+    "image_id": "371f32a0d466161d",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "urinary",
+    "type": "open",
+    "qid": 401
+  },
+  {
+    "image_id": "e779c7f0fe6a82a7",
+    "split": "test",
+    "question": "how is subacute endocarditis caused?",
+    "answer": "by streptococcus viridans on a previously myxomatous mitral valve",
+    "type": "open",
+    "qid": 402
+  },
+  {
+    "image_id": "b931f0ab33a1fb49",
+    "split": "test",
+    "question": "what does inbox in the right photomicrograph show?",
+    "answer": "pas positive tumour cells in perivascular location",
+    "type": "open",
+    "qid": 403
+  },
+  {
+    "image_id": "6dfe6b5566eefbdc",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hematologic",
+    "type": "open",
+    "qid": 404
+  },
+  {
+    "image_id": "2aaa7b3f4505ed07",
+    "split": "test",
+    "question": "why does this image show brain, subarachanoid hemorrhage and hematoma?",
+    "answer": "due to ruptured aneurysm",
+    "type": "open",
+    "qid": 405
+  },
+  {
+    "image_id": "c53a9b9bb9e2adb2",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "prostate",
+    "type": "open",
+    "qid": 406
+  },
+  {
+    "image_id": "e1ea738e5233ea11",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 407
+  },
+  {
+    "image_id": "1e11d19330bd796a",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 408
+  },
+  {
+    "image_id": "ee34688d4c671438",
+    "split": "test",
+    "question": "where is the dead cell seen?",
+    "answer": "in singles",
+    "type": "open",
+    "qid": 409
+  },
+  {
+    "image_id": "bb82116975688103",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "thyroid gland",
+    "type": "open",
+    "qid": 410
+  },
+  {
+    "image_id": "b9d47cde606c360c",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hepatobiliary",
+    "type": "open",
+    "qid": 411
+  },
+  {
+    "image_id": "f0459074dc057149",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 412
+  },
+  {
+    "image_id": "dbdc1b4dac32ad30",
+    "split": "test",
+    "question": "where does this belong to?",
+    "answer": "gastrointestinal system",
+    "type": "open",
+    "qid": 413
+  },
+  {
+    "image_id": "6824efed7dc7f4db",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 414
+  },
+  {
+    "image_id": "bdf68faefaa67b01",
+    "split": "test",
+    "question": "what is typical?",
+    "answer": "necrotic debris",
+    "type": "open",
+    "qid": 415
+  },
+  {
+    "image_id": "6f79e17cd8aaa288",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "metastatic malignant melanoma",
+    "type": "open",
+    "qid": 416
+  },
+  {
+    "image_id": "3176fdbc7b1c778d",
+    "split": "test",
+    "question": "what are illustrated?",
+    "answer": "the principal cellular alterations that characterize reversible cell injury and necrosis",
+    "type": "open",
+    "qid": 417
+  },
+  {
+    "image_id": "6bdbe93fcd81f735",
+    "split": "test",
+    "question": "where is this from?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 418
+  },
+  {
+    "image_id": "3d166b20f52a5089",
+    "split": "test",
+    "question": "what is the superior vena cava invaded by?",
+    "answer": "invaded tumor",
+    "type": "open",
+    "qid": 419
+  },
+  {
+    "image_id": "a6765d02eed60183",
+    "split": "test",
+    "question": "how does close-up enlarge white node?",
+    "answer": "focal necrosis quite good",
+    "type": "open",
+    "qid": 420
+  },
+  {
+    "image_id": "e652df2b8ef6bd87",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "lung",
+    "type": "open",
+    "qid": 421
+  },
+  {
+    "image_id": "641a4f2127739a34",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "massive lesion taken at surgery size of basketball very good",
+    "type": "open",
+    "qid": 422
+  },
+  {
+    "image_id": "f5566c1c171f9cf2",
+    "split": "test",
+    "question": "why does this image show brain, subarachanoid hemorrhage?",
+    "answer": "due to disseminated intravascular coagulation",
+    "type": "open",
+    "qid": 423
+  },
+  {
+    "image_id": "9abfef6e9542e8c9",
+    "split": "test",
+    "question": "where is mononuclear inflammatory cell infiltrate present?",
+    "answer": "in subepithelial and perimuscular layers",
+    "type": "open",
+    "qid": 424
+  },
+  {
+    "image_id": "8af38e4e12f2c71a",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "necrotizing sialometaplasia",
+    "type": "open",
+    "qid": 425
+  },
+  {
+    "image_id": "8412afec90a5d054",
+    "split": "test",
+    "question": "what shows non-specific chronic inflammation and proliferating vessels?",
+    "answer": "the interface between viable non-viable area vessels",
+    "type": "open",
+    "qid": 426
+  },
+  {
+    "image_id": "459c46d96068b8b6",
+    "split": "test",
+    "question": "what is expanded in the region of epiphysis?",
+    "answer": "end of the long bone",
+    "type": "open",
+    "qid": 427
+  },
+  {
+    "image_id": "0049db2bb5e15824",
+    "split": "test",
+    "question": "what is there increased in the red pulp, capsule and the trabeculae?",
+    "answer": "fibrosis trabeculae",
+    "type": "open",
+    "qid": 428
+  },
+  {
+    "image_id": "5d156a3444686cbd",
+    "split": "test",
+    "question": "what shows massive intracellular macrophage infection with acid-fast organisms (filamentous and pink in this acid-fast stain preparation)?",
+    "answer": "mycobacterium avium infection",
+    "type": "open",
+    "qid": 429
+  },
+  {
+    "image_id": "fafa4d17c926aa94",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "good example necrotizing granuloma with giant cells",
+    "type": "open",
+    "qid": 430
+  },
+  {
+    "image_id": "b31311d43c8160ad",
+    "split": "test",
+    "question": "what is this?",
+    "answer": "true bilateral krukenberg",
+    "type": "open",
+    "qid": 431
+  },
+  {
+    "image_id": "975a4215f59fd4a2",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 432
+  },
+  {
+    "image_id": "762666a1b2ca207f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 433
+  },
+  {
+    "image_id": "5bd8a8d1d2d073e3",
+    "split": "test",
+    "question": "what are numerous reactive type ii pneumocytes seen at, associated with regeneration and repair?",
+    "answer": "this stage",
+    "type": "open",
+    "qid": 434
+  },
+  {
+    "image_id": "3700c2718b4261e2",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hand",
+    "type": "open",
+    "qid": 435
+  },
+  {
+    "image_id": "09357708ed441602",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cardiovascular",
+    "type": "open",
+    "qid": 436
+  },
+  {
+    "image_id": "2c48e4692a0d8fca",
+    "split": "test",
+    "question": "a distinctive lacunar cell with a multilobed nucleus containing many small nucleoli is seen lying within a clear space created by retraction of whose cytoplasms?",
+    "answer": "its",
+    "type": "open",
+    "qid": 437
+  },
+  {
+    "image_id": "41808d13ecb7c53b",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "malignant melanoma",
+    "type": "open",
+    "qid": 438
+  },
+  {
+    "image_id": "2380d0787616cb08",
+    "split": "test",
+    "question": "what stain?",
+    "answer": "acid",
+    "type": "open",
+    "qid": 439
+  },
+  {
+    "image_id": "e64566ed95846332",
+    "split": "test",
+    "question": "what is x-ray postmortdissected?",
+    "answer": "ray postmortdissected arteries extensive lesions",
+    "type": "open",
+    "qid": 440
+  },
+  {
+    "image_id": "9b117bc69a3479fc",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "uterus",
+    "type": "open",
+    "qid": 441
+  },
+  {
+    "image_id": "f6d1415ac43b6a08",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "fibroma",
+    "type": "open",
+    "qid": 442
+  },
+  {
+    "image_id": "d9f6a3a60e744979",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "x-ray of pelvis during life showing osteonecrosis in right femoral head slides 7182 and 7183 are gross and postmortx-rays of lesion",
+    "type": "open",
+    "qid": 443
+  },
+  {
+    "image_id": "6480be4003e06288",
+    "split": "test",
+    "question": "where is this part in the figure?",
+    "answer": "endocrine system",
+    "type": "open",
+    "qid": 444
+  },
+  {
+    "image_id": "1aebe3e0fffa5ae0",
+    "split": "test",
+    "question": "what represents cell cycle for permanent cells?",
+    "answer": "circle shown with red line",
+    "type": "open",
+    "qid": 445
+  },
+  {
+    "image_id": "8f9cb4a8b0141ad1",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "esophageal varices due to alcoholic cirrhosis",
+    "type": "open",
+    "qid": 446
+  },
+  {
+    "image_id": "dbb7a2e80de03646",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "endocrine",
+    "type": "open",
+    "qid": 447
+  },
+  {
+    "image_id": "85ea5a3d5e732620",
+    "split": "test",
+    "question": "what do renal tubules and glomeruli show?",
+    "answer": "typical coagulative necrosis",
+    "type": "open",
+    "qid": 448
+  },
+  {
+    "image_id": "fad293d3364e5615",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 449
+  },
+  {
+    "image_id": "3700c2718b4261e2",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "simian crease",
+    "type": "open",
+    "qid": 450
+  },
+  {
+    "image_id": "b9d47cde606c360c",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hepatobiliary",
+    "type": "open",
+    "qid": 451
+  },
+  {
+    "image_id": "ca051d50f912f6c5",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hepatobiliary",
+    "type": "open",
+    "qid": 452
+  },
+  {
+    "image_id": "3eaea95ed94eaea2",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "gangrene both hands due to embolism case of av canal with downs syndrome",
+    "type": "open",
+    "qid": 453
+  },
+  {
+    "image_id": "feade2f42a758f06",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "ulcerations",
+    "type": "open",
+    "qid": 454
+  },
+  {
+    "image_id": "60a62f76dc4a784c",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 455
+  },
+  {
+    "image_id": "fad293d3364e5615",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "larynx",
+    "type": "open",
+    "qid": 456
+  },
+  {
+    "image_id": "ba68a6a5d95d2aa4",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "mixed mesodermal tumor",
+    "type": "open",
+    "qid": 457
+  },
+  {
+    "image_id": "7ee6fcd17141479f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "cephalothoracopagus janiceps",
+    "type": "open",
+    "qid": 458
+  },
+  {
+    "image_id": "5d156a3444686cbd",
+    "split": "test",
+    "question": "what is aids?",
+    "answer": "acquired immunodeficiency syndrome",
+    "type": "open",
+    "qid": 459
+  },
+  {
+    "image_id": "b90bb9c7ddbaa887",
+    "split": "test",
+    "question": "where is this from?",
+    "answer": "female reproductive system",
+    "type": "open",
+    "qid": 460
+  },
+  {
+    "image_id": "fe0d812d00bcf232",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "urinary",
+    "type": "open",
+    "qid": 461
+  },
+  {
+    "image_id": "0e7fb2111a7421af",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "coronary artery atherosclerosis",
+    "type": "open",
+    "qid": 462
+  },
+  {
+    "image_id": "37ac21a454ea2cde",
+    "split": "test",
+    "question": "what is extensive in the space of disse causing compression and pressure atrophy of hepatocytes?",
+    "answer": "deposition",
+    "type": "open",
+    "qid": 463
+  },
+  {
+    "image_id": "3c412a0c0059ffcb",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "hand",
+    "type": "open",
+    "qid": 464
+  },
+  {
+    "image_id": "00358eaf2d32ed8f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "pituitary",
+    "type": "open",
+    "qid": 465
+  },
+  {
+    "image_id": "4a5f438dbd414072",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "skin",
+    "type": "open",
+    "qid": 466
+  },
+  {
+    "image_id": "8ee9b488d063bbc8",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "spleen",
+    "type": "open",
+    "qid": 467
+  },
+  {
+    "image_id": "1da6614b693d391e",
+    "split": "test",
+    "question": "what shows healed granulomas?",
+    "answer": "the periphery",
+    "type": "open",
+    "qid": 468
+  },
+  {
+    "image_id": "cb2c7d581afe9bd0",
+    "split": "test",
+    "question": "how many antitrypsin was talc used to sclerose emphysematous lung, alpha-deficiency?",
+    "answer": "1",
+    "type": "open",
+    "qid": 469
+  },
+  {
+    "image_id": "0023bb215615c7cf",
+    "split": "test",
+    "question": "where is this part in?",
+    "answer": "spleen",
+    "type": "open",
+    "qid": 470
+  },
+  {
+    "image_id": "ebecd952e26122bc",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "good photo nodular lateral lobes large median lobe and hyperemic bladder mucosa with increased trabeculation",
+    "type": "open",
+    "qid": 471
+  },
+  {
+    "image_id": "b52bea1878e821aa",
+    "split": "test",
+    "question": "what shows a well-differentiated tumour composed of spindle-shaped cells forming interlacing fascicles producing a typical herring-bone pattern?",
+    "answer": "microscopy",
+    "type": "open",
+    "qid": 472
+  },
+  {
+    "image_id": "acb523cd0b8656b4",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "heart",
+    "type": "open",
+    "qid": 473
+  },
+  {
+    "image_id": "ee2b323bfc58b996",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "lung",
+    "type": "open",
+    "qid": 474
+  },
+  {
+    "image_id": "8598b8b02cde5c0e",
+    "split": "test",
+    "question": "what is rocky mountain spotted?",
+    "answer": "fever",
+    "type": "open",
+    "qid": 475
+  },
+  {
+    "image_id": "d9ec42af80f22e94",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "lymph node",
+    "type": "open",
+    "qid": 476
+  },
+  {
+    "image_id": "7494d94c4905714c",
+    "split": "test",
+    "question": "what removed shows size of organs quite well and renal facies?",
+    "answer": "opened dysmorphic body with all except kidneys",
+    "type": "open",
+    "qid": 477
+  },
+  {
+    "image_id": "6f79e17cd8aaa288",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "small intestine",
+    "type": "open",
+    "qid": 478
+  },
+  {
+    "image_id": "ffb9cbd2b6b431d3",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "muscle",
+    "type": "open",
+    "qid": 479
+  },
+  {
+    "image_id": "1da6614b693d391e",
+    "split": "test",
+    "question": "what does the periphery show?",
+    "answer": "healed granulomas",
+    "type": "open",
+    "qid": 480
+  },
+  {
+    "image_id": "2063831d67d25e32",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 481
+  },
+  {
+    "image_id": "77df753b0a386b16",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "spleen",
+    "type": "open",
+    "qid": 482
+  },
+  {
+    "image_id": "5bd8a8d1d2d073e3",
+    "split": "test",
+    "question": "what is marked by resorption of hyaline membranes and thickening of alveolar septa by inflammatory cells, fibroblasts, and collagen?",
+    "answer": "the healing stage",
+    "type": "open",
+    "qid": 483
+  },
+  {
+    "image_id": "eb9d452eaca24353",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "anencephaly",
+    "type": "open",
+    "qid": 484
+  },
+  {
+    "image_id": "e4625731b2278c0a",
+    "split": "test",
+    "question": "what tend to be larger at the time of diagnosis than those that secrete a hormone?",
+    "answer": "nonfunctioning adenomas",
+    "type": "open",
+    "qid": 485
+  },
+  {
+    "image_id": "db250635ceb91f37",
+    "split": "test",
+    "question": "where is this from?",
+    "answer": "gastrointestinal system",
+    "type": "open",
+    "qid": 486
+  },
+  {
+    "image_id": "47b15d294143718d",
+    "split": "test",
+    "question": "what shows coagulative necrosis and submucosal haemorrhages?",
+    "answer": "mucosa in the infarcted area",
+    "type": "open",
+    "qid": 487
+  },
+  {
+    "image_id": "cb4a0a4cb5e45410",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "posterior view of body lesions mostly in head neck and thorax",
+    "type": "open",
+    "qid": 488
+  },
+  {
+    "image_id": "9daa595a25720b78",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "gastrointestinal",
+    "type": "open",
+    "qid": 489
+  },
+  {
+    "image_id": "6480be4003e06288",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "hashimoto 's thyroiditis",
+    "type": "open",
+    "qid": 490
+  },
+  {
+    "image_id": "df6759b83d7249e4",
+    "split": "test",
+    "question": "where is this?",
+    "answer": "pancreas",
+    "type": "open",
+    "qid": 491
+  },
+  {
+    "image_id": "2de105edd511dddb",
+    "split": "test",
+    "question": "what are present?",
+    "answer": "extremities",
+    "type": "open",
+    "qid": 492
+  },
+  {
+    "image_id": "57882d02a999e532",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "oral",
+    "type": "open",
+    "qid": 493
+  },
+  {
+    "image_id": "762666a1b2ca207f",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "vasculature",
+    "type": "open",
+    "qid": 494
+  },
+  {
+    "image_id": "ccdf49cb14a11c33",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "esophagus",
+    "type": "open",
+    "qid": 495
+  },
+  {
+    "image_id": "1672af43206e495c",
+    "split": "test",
+    "question": "d lose whose cell membrane further during passage through the spleen?",
+    "answer": "their",
+    "type": "open",
+    "qid": 496
+  },
+  {
+    "image_id": "47db02959611347c",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "lymph node",
+    "type": "open",
+    "qid": 497
+  },
+  {
+    "image_id": "227efc7f6efaa500",
+    "split": "test",
+    "question": "what is present?",
+    "answer": "nervous",
+    "type": "open",
+    "qid": 498
+  },
+  {
+    "image_id": "3af4e439518b4bed",
+    "split": "test",
+    "question": "what does this image show?",
+    "answer": "staghorn calculi in renal pelvis",
+    "type": "open",
+    "qid": 499
+  }
+]

@@ -1,0 +1,3 @@
+model,device,n,p50_ms,p95_ms,mean_ms
+plip,cuda,100,9.84,11.74,9.56
+clip,cuda,100,10.39,20.86,12.05

@@ -1,0 +1,263 @@
+[
+  {
+    "question": "what is present?",
+    "answer": "respiratory",
+    "description": "The query image most likely shows respiratory issues, as seen in item [1].",
+    "citations": [
+      1
+    ],
+    "retrieved_items": [
+      {
+        "n": 1,
+        "image_id": "9eb7f59fe72a5cf9",
+        "image_score": 0.8399,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\9eb7f59fe72a5cf9.jpg",
+        "description": "What stain? This image shows lung. Do this image shows lung, bronchopneumonia, bacterial, tissue gram stain? Yes. Respiratory is present. This is from the lung.",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "image_id": "90c6599f7bb03f22",
+        "image_score": 0.8372,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\90c6599f7bb03f22.jpg",
+        "description": "This image shows cryptococcal dematitis. This is from the skin.",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "image_id": "9fc9a498ccf84daf",
+        "image_score": 0.833,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\9fc9a498ccf84daf.jpg",
+        "description": "This image shows heart. This image shows heart, microthrombi, thrombotic thrombocytopenic purpura. Cardiovascular is present. Where is this in? In heart.",
+        "cited": false
+      },
+      {
+        "n": 4,
+        "image_id": "3ff636edb292105f",
+        "image_score": 0.8288,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\3ff636edb292105f.jpg",
+        "description": "What stain gram negative bacteria? Grams. Does grams stain gram negative bacteria? Yes. This image shows grams stain gram negative bacteria. Brain is present. Meningitis purulent is present. How do grams stain gram bacteria? Negative.",
+        "cited": false
+      },
+      {
+        "n": 5,
+        "image_id": "04199efed11a3cc9",
+        "image_score": 0.8285,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\04199efed11a3cc9.jpg",
+        "description": "What stain a zillion organisms? Oil acid. Does oil acid stain a zillion organisms? Yes. This image shows oil acid fast stain a zillion organisms. Lymph node is present. Tuberculosis is present.",
+        "cited": false
+      }
+    ],
+    "scores": [
+      0.8399,
+      0.8372,
+      0.833,
+      0.8288,
+      0.8285
+    ],
+    "prompt_used": "You are a pathology assistant helping to describe pathology images for research and education (not for clinical use).\nYou can NOT see the query image. You are given numbered context items. Each item comes from a DIFFERENT image in a reference collection that looks similar to the query image, with that image's description and some of its question-answer pairs.\nRules:\n1. Base your answer on the context items. The question itself may also describe the query image, you can use that too. Do not add other outside facts.\n2. Cite the items you used with their numbers, like [1] or [2][4].\n3. Items with higher similarity are more likely to show the same thing as the query image. If items disagree, go with what most of the similar items say.\n4. Always give your best short answer. Only answer \"insufficient evidence\" if none of the context items is related to the question at all.\n5. For a yes/no question the answer must be exactly \"yes\" or \"no\". For other questions answer with a short phrase (1-5 words), in the same style as the answers in the context.\nReply with JSON only: {\"answer\": \"<short answer>\", \"description\": \"<1-3 sentences on what the query image most likely shows, with citations>\", \"citations\": [<item numbers>]}\n\nContext items:\n\n[1] (similarity 0.840)\nDescription: What stain? This image shows lung. Do this image shows lung, bronchopneumonia, bacterial, tissue gram stain? Yes. Respiratory is present. This is from the lung.\nQA pairs from this image:\n- Q: what is present? A: respiratory\n- Q: is respiratory present? A: yes\n- Q: what stain? A: this image shows lung\n\n[2] (similarity 0.837)\nDescription: This image shows cryptococcal dematitis. This is from the skin.\nQA pairs from this image:\n- Q: where is this? A: skin\n- Q: what does this image show? A: cryptococcal dematitis\n- Q: does this image show cryptococcal dematitis? A: yes\n\n[3] (similarity 0.833)\nDescription: This image shows heart. This image shows heart, microthrombi, thrombotic thrombocytopenic purpura. Cardiovascular is present. Where is this in? In heart.\nQA pairs from this image:\n- Q: what is present? A: cardiovascular\n- Q: is cardiovascular present? A: yes\n- Q: is nipple duplication present? A: no\n\n[4] (similarity 0.829)\nDescription: What stain gram negative bacteria? Grams. Does grams stain gram negative bacteria? Yes. This image shows grams stain gram negative bacteria. Brain is present. Meningitis purulent is present. How do grams stain gram bacteria? Negative.\nQA pairs from this image:\n- Q: what is present? A: brain\n- Q: what is present? A: meningitis purulent\n- Q: is brain present? A: yes\n\n[5] (similarity 0.829)\nDescription: What stain a zillion organisms? Oil acid. Does oil acid stain a zillion organisms? Yes. This image shows oil acid fast stain a zillion organisms. Lymph node is present. Tuberculosis is present.\nQA pairs from this image:\n- Q: what is present? A: lymph node\n- Q: what is present? A: tuberculosis\n- Q: is fibroma present? A: no\n\nQuestion about the query image: what is present?",
+    "insufficient_evidence": false,
+    "guard": null,
+    "raw_output": "{\"answer\": \"respiratory\", \"description\": \"The query image most likely shows respiratory issues, as seen in item [1].\", \"citations\": [1]}",
+    "mode": "rag",
+    "image_id": "a30b906e4bbe733a",
+    "gold": "respiratory"
+  },
+  {
+    "question": "what is present?",
+    "answer": "leiomyomas",
+    "description": "The query image most likely shows external view of uterus with two small subserosal myomas, as described in item [1].",
+    "citations": [
+      1
+    ],
+    "retrieved_items": [
+      {
+        "n": 1,
+        "image_id": "54876ea1a5291ba6",
+        "image_score": 0.9103,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\54876ea1a5291ba6.jpg",
+        "description": "What represent? A bulge. Do a bulge represent? Yes. This image shows external view of uterus with two small subserosal myomas. How does this image show external view of uterus? With two small subserosal myomas. What is in photo? Normal ovary. What is normal ovary in? In photo. Is normal ovary in photo? Yes. How much lesion are small normal ovary is in photo? One. What are small normal ovary is in photo? Intramural one lesion. What are intramural one lesion is in photo? Intramural. Are intramural one lesion small normal ovary is in photo? Yes. Female reproductive is present. Leiomyomas is present. Where does this part belong to? Female reproductive system. What are intramural one lesion is in photo? Small normal ovary. What represent? External view of uterus with two small subserosal myomas and a bulge. How are intramural one lesion normal ovary is in photo? Small. How are intramural one lesion small ovary is in photo? Normal.",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "image_id": "350dd25fb2528cf8",
+        "image_score": 0.9432,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\350dd25fb2528cf8.jpg",
+        "description": "This image shows thyroid. How does this image show thyroid, nodular colloid goiter? With cystic degeneration. This image shows thyroid, nodular colloid goiter with cystic degeneration. Endocrine is present. Where does this belong to? Endocrine system.",
+        "cited": false
+      },
+      {
+        "n": 3,
+        "image_id": "8d2c729752d143a2",
+        "image_score": 0.935,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\8d2c729752d143a2.jpg",
+        "description": "This image shows thyroid. This image shows thyroid, hashimotos. Endocrine is present. Where does this belong to? Endocrine system.",
+        "cited": false
+      },
+      {
+        "n": 4,
+        "image_id": "184e5b5edf4b51db",
+        "image_score": 0.934,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\184e5b5edf4b51db.jpg",
+        "description": "What does not show bladder well? So-called median bar. What does so-called median bar show bladder well? Bar not. Does so-called median bar not show bladder well? Yes. This image shows large medial lobar so-called median bar not show bladder well. This image shows large medial lobar so-called median bar does not show bladder well. Prostate is present. Hyperplasia is present.",
+        "cited": false
+      },
+      {
+        "n": 5,
+        "image_id": "8f14b8b521f97159",
+        "image_score": 0.9288,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\8f14b8b521f97159.jpg",
+        "description": "How many quite small typical probably due to mumps have no history at this time? One. What have no history at this time? Cut surface both testicles on normal and one quite small typical probably due to mumps. What do cut surface both testicles on normal and one quite small typical probably due to mumps have? Cut. Do cut surface both testicles on normal and one quite small typical probably due to mumps have no history at this time? Yes. Why does this image show that cut surface both testicles on normal and one quite small typical probably? Due to mumps have no history at time. This image shows that cut surface both testicles on normal and one quite small typical probably due to mumps have no history at time. This image shows that cut surface both testicles on normal and one quite small typical probably due to mumps have no history at this time. Fibrosis mumps is present.",
+        "cited": false
+      }
+    ],
+    "scores": [
+      0.9103,
+      0.9432,
+      0.935,
+      0.934,
+      0.9288
+    ],
+    "prompt_used": "You are a pathology assistant helping to describe pathology images for research and education (not for clinical use).\nYou can NOT see the query image. You are given numbered context items. Each item comes from a DIFFERENT image in a reference collection that looks similar to the query image, with that image's description and some of its question-answer pairs.\nRules:\n1. Base your answer on the context items. The question itself may also describe the query image, you can use that too. Do not add other outside facts.\n2. Cite the items you used with their numbers, like [1] or [2][4].\n3. Items with higher similarity are more likely to show the same thing as the query image. If items disagree, go with what most of the similar items say.\n4. Always give your best short answer. Only answer \"insufficient evidence\" if none of the context items is related to the question at all.\n5. For a yes/no question the answer must be exactly \"yes\" or \"no\". For other questions answer with a short phrase (1-5 words), in the same style as the answers in the context.\nReply with JSON only: {\"answer\": \"<short answer>\", \"description\": \"<1-3 sentences on what the query image most likely shows, with citations>\", \"citations\": [<item numbers>]}\n\nContext items:\n\n[1] (similarity 0.910)\nDescription: What represent? A bulge. Do a bulge represent? Yes. This image shows external view of uterus with two small subserosal myomas. How does this image show external view of uterus? With two small subserosal myomas. What is in photo? Normal ovary. What is normal ovary in? In photo. Is normal ovary in photo? Yes. How much lesion are small normal ...\nQA pairs from this image:\n- Q: what is present? A: female reproductive\n- Q: what is present? A: leiomyomas\n- Q: is gangrene present? A: no\n\n[2] (similarity 0.943)\nDescription: This image shows thyroid. How does this image show thyroid, nodular colloid goiter? With cystic degeneration. This image shows thyroid, nodular colloid goiter with cystic degeneration. Endocrine is present. Where does this belong to? Endocrine system.\nQA pairs from this image:\n- Q: what is present? A: endocrine\n- Q: is endocrine present? A: yes\n- Q: is myocardium present? A: no\n\n[3] (similarity 0.935)\nDescription: This image shows thyroid. This image shows thyroid, hashimotos. Endocrine is present. Where does this belong to? Endocrine system.\nQA pairs from this image:\n- Q: what is present? A: endocrine\n- Q: is endocrine present? A: yes\n- Q: is this photo of infant from head to toe present? A: no\n\n[4] (similarity 0.934)\nDescription: What does not show bladder well? So-called median bar. What does so-called median bar show bladder well? Bar not. Does so-called median bar not show bladder well? Yes. This image shows large medial lobar so-called median bar not show bladder well. This image shows large medial lobar so-called median bar does not show bladder well. Prostate is present. Hyperplasia is ...\nQA pairs from this image:\n- Q: what is present? A: prostate\n- Q: what is present? A: hyperplasia\n- Q: is prostate present? A: yes\n\n[5] (similarity 0.929)\nDescription: How many quite small typical probably due to mumps have no history at this time? One. What have no history at this time? Cut surface both testicles on normal and one quite small typical probably due to mumps. What do cut surface both testicles on normal and one quite small typical probably due to mumps have? Cut. Do cut surface ...\nQA pairs from this image:\n- Q: what is present? A: fibrosis mumps\n- Q: is fibrosis mumps present? A: yes\n- Q: what does this image show? A: that cut surface both testicles on normal and one quite small typical probably due to mumps have no history at time\n\nQuestion about the query image: what is present?",
+    "insufficient_evidence": false,
+    "guard": null,
+    "raw_output": "{\"answer\": \"leiomyomas\", \"description\": \"The query image most likely shows external view of uterus with two small subserosal myomas, as described in item [1].\", \"citations\": [1]}",
+    "mode": "rag",
+    "image_id": "e3d717647b3926a8",
+    "gold": "endocrine"
+  },
+  {
+    "question": "what is in a patient who died suddenly?",
+    "answer": "coronary artery",
+    "description": "The query image most likely shows a patient who died suddenly, as it depicts atherosclerosis and thrombotic occlusion in the coronary artery, which can lead to sudden death.",
+    "citations": [
+      1,
+      2,
+      5
+    ],
+    "retrieved_items": [
+      {
+        "n": 1,
+        "image_id": "c5643bfa30181e5d",
+        "image_score": 0.923,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\c5643bfa30181e5d.jpg",
+        "description": "This image shows coronary artery with atherosclerosis and thrombotic occlusion. How does this image show coronary artery? With atherosclerosis and thrombotic occlusion. Cardiovascular is present. Vasculature is present. This is from the vasculature.",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "image_id": "21201303b7db82f5",
+        "image_score": 0.91,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\21201303b7db82f5.jpg",
+        "description": "This image shows atherosclerosis. Cardiovascular is present. Vasculature is present. Where is this in? In vasculature. What left anterior descending coronary artery? Atherosclerosis. What is atherosclerosis left? Anterior descending coronary artery. How is atherosclerosis left anterior descending artery? Coronary.",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "image_id": "2ddbce48227a261e",
+        "image_score": 0.9004,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\2ddbce48227a261e.jpg",
+        "description": "This image shows stomach. This image shows stomach, necrotizing esophagitis and gastritis, sulfuric acid ingested as suicide attempt. Gastrointestinal is present. This is from the gastrointestinal system. What ingested as suicide attempt? Stomach, necrotizing esophagitis and gastritis, sulfuric acid. What is stomach , necrotizing esophagitis and gastritis , sulfuric acid ingested? As suicide attempt.",
+        "cited": false
+      },
+      {
+        "n": 4,
+        "image_id": "0649ccea24ec760f",
+        "image_score": 0.8998,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\0649ccea24ec760f.jpg",
+        "description": "What shows sub-basement membrane fibrosis, eosinophilic inflammation, and smooth muscle hyperplasia? The bronchial biopsy specimen. What does the bronchial biopsy specimen from the asthmatic patient show? Sub-basement membrane fibrosis. Does the bronchial biopsy specimen from an asthmatic patient show sub-basement membrane fibrosis, eosinophilic inflammation? Yes.",
+        "cited": false
+      },
+      {
+        "n": 5,
+        "image_id": "a29ec7c9f1518a6c",
+        "image_score": 0.8982,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\a29ec7c9f1518a6c.jpg",
+        "description": "This image shows atherosclerosis. Cardiovascular is present. Vasculature is present. Where is this in? In vasculature. What left anterior descending coronary artery? Atherosclerosis. What is atherosclerosis left? Anterior descending coronary artery. How is atherosclerosis left anterior descending artery? Coronary.",
+        "cited": true
+      }
+    ],
+    "scores": [
+      0.923,
+      0.91,
+      0.9004,
+      0.8998,
+      0.8982
+    ],
+    "prompt_used": "You are a pathology assistant helping to describe pathology images for research and education (not for clinical use).\nYou can NOT see the query image. You are given numbered context items. Each item comes from a DIFFERENT image in a reference collection that looks similar to the query image, with that image's description and some of its question-answer pairs.\nRules:\n1. Base your answer on the context items. The question itself may also describe the query image, you can use that too. Do not add other outside facts.\n2. Cite the items you used with their numbers, like [1] or [2][4].\n3. Items with higher similarity are more likely to show the same thing as the query image. If items disagree, go with what most of the similar items say.\n4. Always give your best short answer. Only answer \"insufficient evidence\" if none of the context items is related to the question at all.\n5. For a yes/no question the answer must be exactly \"yes\" or \"no\". For other questions answer with a short phrase (1-5 words), in the same style as the answers in the context.\nReply with JSON only: {\"answer\": \"<short answer>\", \"description\": \"<1-3 sentences on what the query image most likely shows, with citations>\", \"citations\": [<item numbers>]}\n\nContext items:\n\n[1] (similarity 0.923)\nDescription: This image shows coronary artery with atherosclerosis and thrombotic occlusion. How does this image show coronary artery? With atherosclerosis and thrombotic occlusion. Cardiovascular is present. Vasculature is present. This is from the vasculature.\nQA pairs from this image:\n- Q: what is present? A: cardiovascular\n- Q: what is present? A: vasculature\n- Q: is cardiovascular present? A: yes\n\n[2] (similarity 0.910)\nDescription: This image shows atherosclerosis. Cardiovascular is present. Vasculature is present. Where is this in? In vasculature. What left anterior descending coronary artery? Atherosclerosis. What is atherosclerosis left? Anterior descending coronary artery. How is atherosclerosis left anterior descending artery? Coronary.\nQA pairs from this image:\n- Q: what is present? A: cardiovascular\n- Q: what is present? A: vasculature\n- Q: where is this in? A: in vasculature\n\n[3] (similarity 0.900)\nDescription: This image shows stomach. This image shows stomach, necrotizing esophagitis and gastritis, sulfuric acid ingested as suicide attempt. Gastrointestinal is present. This is from the gastrointestinal system. What ingested as suicide attempt? Stomach, necrotizing esophagitis and gastritis, sulfuric acid. What is stomach , necrotizing esophagitis and gastritis , sulfuric acid ingested? As suicide attempt.\nQA pairs from this image:\n- Q: what is present? A: gastrointestinal\n- Q: what is stomach , necrotizing esophagitis and gastritis , sulfuric acid ingested? A: as suicide attempt\n- Q: is gastrointestinal present? A: yes\n\n[4] (similarity 0.900)\nDescription: What shows sub-basement membrane fibrosis, eosinophilic inflammation, and smooth muscle hyperplasia? The bronchial biopsy specimen. What does the bronchial biopsy specimen from the asthmatic patient show? Sub-basement membrane fibrosis. Does the bronchial biopsy specimen from an asthmatic patient show sub-basement membrane fibrosis, eosinophilic inflammation? Yes.\nQA pairs from this image:\n- Q: what does the bronchial biopsy specimen from the asthmatic patient show? A: sub-basement membrane fibrosis\n- Q: what shows sub-basement membrane fibrosis, eosinophilic inflammation, and smooth muscle hyperplasia? A: the bronchial biopsy specimen\n- Q: does the bronchial biopsy specimen from an asthmatic patient show sub-basement membrane fibrosis, eosinophilic inflammation? A: yes\n\n[5] (similarity 0.898)\nDescription: This image shows atherosclerosis. Cardiovascular is present. Vasculature is present. Where is this in? In vasculature. What left anterior descending coronary artery? Atherosclerosis. What is atherosclerosis left? Anterior descending coronary artery. How is atherosclerosis left anterior descending artery? Coronary.\nQA pairs from this image:\n- Q: what is present? A: cardiovascular\n- Q: what is present? A: vasculature\n- Q: where is this in? A: in vasculature\n\nQuestion about the query image: what is in a patient who died suddenly?",
+    "insufficient_evidence": false,
+    "guard": null,
+    "raw_output": "{\"answer\": \"coronary artery\", \"description\": \"The query image most likely shows a patient who died suddenly, as it depicts atherosclerosis and thrombotic occlusion in the coronary artery, which can lead to sudden death.\", \"citations\": [1, 2, 5]}",
+    "mode": "rag",
+    "image_id": "1a4381f8b26b8d79",
+    "gold": "plaque rupture without superimposed thrombus"
+  },
+  {
+    "question": "what is present?",
+    "answer": "urinary",
+    "description": "The query image most likely shows urinary, as all highly similar images mention this presence.",
+    "citations": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "retrieved_items": [
+      {
+        "n": 1,
+        "image_id": "abd540ee6c200fd7",
+        "image_score": 0.9628,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\abd540ee6c200fd7.jpg",
+        "description": "Urinary is present. This is from the urinary.",
+        "cited": true
+      },
+      {
+        "n": 2,
+        "image_id": "8d8323a46a9604c6",
+        "image_score": 0.9616,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\8d8323a46a9604c6.jpg",
+        "description": "Urinary is present. This is from the urinary.",
+        "cited": true
+      },
+      {
+        "n": 3,
+        "image_id": "52445435d908eb0d",
+        "image_score": 0.9261,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\52445435d908eb0d.jpg",
+        "description": "This image shows antiglomerlar basement membrane. This image shows antiglomerlar basement membrane, kappa. Urinary is present. This is from the urinary.",
+        "cited": true
+      },
+      {
+        "n": 4,
+        "image_id": "5f514a38c35648a5",
+        "image_score": 0.907,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\5f514a38c35648a5.jpg",
+        "description": "This image shows antiglomerlar basement membrane. This image shows antiglomerlar basement membrane, igg. Urinary is present. This is from the urinary.",
+        "cited": true
+      },
+      {
+        "n": 5,
+        "image_id": "8f2053723da53fdc",
+        "image_score": 0.9055,
+        "path": "C:\\Users\\Parth\\Desktop\\Vector Database Programming project\\data\\processed\\images\\8f2053723da53fdc.jpg",
+        "description": "What shows apple-green birefringence under polarized light, a diagnostic feature of amyloid? Congo red staining. What does congo red staining show under polarized light, a diagnostic feature of amyloid? Apple-green birefringence. Does congo red staining show apple-green birefringence under polarized light, a diagnostic feature of amyloid? Yes.",
+        "cited": false
+      }
+    ],
+    "scores": [
+      0.9628,
+      0.9616,
+      0.9261,
+      0.907,
+      0.9055
+    ],
+    "prompt_used": "You are a pathology assistant helping to describe pathology images for research and education (not for clinical use).\nYou can NOT see the query image. You are given numbered context items. Each item comes from a DIFFERENT image in a reference collection that looks similar to the query image, with that image's description and some of its question-answer pairs.\nRules:\n1. Base your answer on the context items. The question itself may also describe the query image, you can use that too. Do not add other outside facts.\n2. Cite the items you used with their numbers, like [1] or [2][4].\n3. Items with higher similarity are more likely to show the same thing as the query image. If items disagree, go with what most of the similar items say.\n4. Always give your best short answer. Only answer \"insufficient evidence\" if none of the context items is related to the question at all.\n5. For a yes/no question the answer must be exactly \"yes\" or \"no\". For other questions answer with a short phrase (1-5 words), in the same style as the answers in the context.\nReply with JSON only: {\"answer\": \"<short answer>\", \"description\": \"<1-3 sentences on what the query image most likely shows, with citations>\", \"citations\": [<item numbers>]}\n\nContext items:\n\n[1] (similarity 0.963)\nDescription: Urinary is present. This is from the urinary.\nQA pairs from this image:\n- Q: what is present? A: urinary\n- Q: is urinary present? A: yes\n- Q: where is this? A: urinary\n\n[2] (similarity 0.962)\nDescription: Urinary is present. This is from the urinary.\nQA pairs from this image:\n- Q: what is present? A: urinary\n- Q: is urinary present? A: yes\n- Q: is bone nearly completely filled with tumor primary present? A: no\n\n[3] (similarity 0.926)\nDescription: This image shows antiglomerlar basement membrane. This image shows antiglomerlar basement membrane, kappa. Urinary is present. This is from the urinary.\nQA pairs from this image:\n- Q: what is present? A: urinary\n- Q: is urinary present? A: yes\n- Q: is cut edge of mesentery present? A: no\n\n[4] (similarity 0.907)\nDescription: This image shows antiglomerlar basement membrane. This image shows antiglomerlar basement membrane, igg. Urinary is present. This is from the urinary.\nQA pairs from this image:\n- Q: what is present? A: urinary\n- Q: is urinary present? A: yes\n- Q: where is this? A: urinary\n\n[5] (similarity 0.905)\nDescription: What shows apple-green birefringence under polarized light, a diagnostic feature of amyloid? Congo red staining. What does congo red staining show under polarized light, a diagnostic feature of amyloid? Apple-green birefringence. Does congo red staining show apple-green birefringence under polarized light, a diagnostic feature of amyloid? Yes.\nQA pairs from this image:\n- Q: what shows apple-green birefringence under polarized light, a diagnostic feature of amyloid? A: congo red staining\n- Q: what does congo red staining show under polarized light, a diagnostic feature of amyloid? A: apple-green birefringence\n- Q: does congo red staining show apple-green birefringence under polarized light, a diagnostic feature of amyloid? A: yes\n\nQuestion about the query image: what is present?",
+    "insufficient_evidence": false,
+    "guard": null,
+    "raw_output": "{\"answer\": \"urinary\", \"description\": \"The query image most likely shows urinary, as all highly similar images mention this presence.\", \"citations\": [1, 2, 3, 4]}",
+    "mode": "rag",
+    "image_id": "97ed6adc18c0df04",
+    "gold": "urinary"
+  }
+]

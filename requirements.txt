@@ -1,0 +1,36 @@
+# PyTorch: install separately first so you get the right CUDA build (see README)
+#   GPU (RTX 50xx needs cu128):  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#   CPU only:                    pip install torch torchvision
+torch>=2.7
+torchvision
+
+# models + data
+transformers>=4.45
+datasets>=3.0
+pillow
+numpy<2.3
+pandas
+
+# vector db
+faiss-cpu>=1.8
+
+# llm
+requests
+python-dotenv
+
+# eval
+scikit-learn
+bert-score
+rouge-score
+nltk
+matplotlib
+
+# demo
+gradio>=5.0
+
+# config / misc
+pyyaml
+tqdm
+
+# tests
+pytest

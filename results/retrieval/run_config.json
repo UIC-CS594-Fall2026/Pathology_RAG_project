@@ -1,0 +1,55 @@
+{
+  "config": {
+    "seed": 42,
+    "index": {
+      "type": "flat",
+      "hnsw_m": 32,
+      "hnsw_ef_search": 64
+    },
+    "retrieval": {
+      "k": 5,
+      "rrf_k": 60
+    },
+    "eval": {
+      "n_qa_samples": 500,
+      "k_values": [
+        1,
+        5,
+        10
+      ],
+      "rag_k_values": [
+        1,
+        3,
+        5,
+        10
+      ]
+    }
+  },
+  "depth_per_list": 50,
+  "generic_frac": 0.02,
+  "generic_answers": [
+    "brain",
+    "cardiovascular",
+    "endocrine",
+    "endocrine system",
+    "female reproductive",
+    "female reproductive system",
+    "gastrointestinal",
+    "gastrointestinal system",
+    "heart",
+    "hematologic",
+    "hepatobiliary",
+    "joints",
+    "kidney",
+    "liver",
+    "lung",
+    "lymph node",
+    "nervous",
+    "oral",
+    "respiratory",
+    "skin",
+    "spleen",
+    "urinary",
+    "vasculature"
+  ]
+}

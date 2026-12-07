@@ -1,0 +1,62 @@
+{
+  "plip": {
+    "model": "plip",
+    "hf_name": "vinid/plip",
+    "device": "cuda",
+    "dim": 512,
+    "image_embed_seconds": 14.7,
+    "image_flat": {
+      "n_vectors": 2546,
+      "build_seconds": 0.001,
+      "faiss_file_mb": 5.21
+    },
+    "image_hnsw": {
+      "n_vectors": 2546,
+      "build_seconds": 0.239,
+      "faiss_file_mb": 5.91
+    },
+    "text_embed_seconds": 5.5,
+    "text_flat": {
+      "n_vectors": 6964,
+      "build_seconds": 0.003,
+      "faiss_file_mb": 14.26
+    },
+    "text_hnsw": {
+      "n_vectors": 6964,
+      "build_seconds": 0.099,
+      "faiss_file_mb": 16.15
+    },
+    "queries_validation_embed_seconds": 4.9,
+    "queries_test_embed_seconds": 5.0
+  },
+  "clip": {
+    "model": "clip",
+    "hf_name": "openai/clip-vit-base-patch32",
+    "device": "cuda",
+    "dim": 512,
+    "image_embed_seconds": 15.4,
+    "image_flat": {
+      "n_vectors": 2546,
+      "build_seconds": 0.002,
+      "faiss_file_mb": 5.21
+    },
+    "image_hnsw": {
+      "n_vectors": 2546,
+      "build_seconds": 0.233,
+      "faiss_file_mb": 5.91
+    },
+    "text_embed_seconds": 5.4,
+    "text_flat": {
+      "n_vectors": 6964,
+      "build_seconds": 0.004,
+      "faiss_file_mb": 14.26
+    },
+    "text_hnsw": {
+      "n_vectors": 6964,
+      "build_seconds": 0.09,
+      "faiss_file_mb": 16.15
+    },
+    "queries_validation_embed_seconds": 4.9,
+    "queries_test_embed_seconds": 5.2
+  }
+}

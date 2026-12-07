@@ -1,0 +1,2381 @@
+{
+  "n": 100,
+  "k": 5,
+  "seed": 42,
+  "llm": {
+    "backend": "ollama",
+    "model": "qwen2.5:7b",
+    "ollama_url": "http://localhost:11434",
+    "temperature": 0.0,
+    "max_tokens": 300,
+    "min_score": 0.835
+  },
+  "outputs": [
+    {
+      "style": "strict",
+      "question": "is side present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is anomalous origin present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is lymphangiomatosis present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does the wall of the stomach in the region of pyloric canal show thick wall coated internally by brownish, tan and necrotic material which is organised blood clot arrow?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is leiomyomas present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "is female reproductive present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show small intestine, multifocal ulcers and hemorrhages, mucosal congestion?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is capillary present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [
+        1
+      ],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "do interstitial fibrosis and tubular atrophy consist of uncalcified osteoid?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "do small vegetations surround scattered, large, pale-staining lymphocytic and histiocytic variants popcorn cells?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does the cyst wall show palisade layer of histiocytes?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "is there increased cellularity due to proliferation of mesangial cels, endothelial cells and some epithelial cells and infiltration of the tuft by neutrophils and monocytes?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is oral present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is tuberculosis present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show garres osteomyelitis proliferative periosteitis?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "strict",
+      "question": "does polyarteritis nodosa show low molecular weight keratin?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "strict",
+      "question": "does peritoneal fluid show hyaline membrane disease?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show good example of large umbilical hernia?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is beckwith-wiedemann syndrome present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show esophagus, esophogeal varices?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show esophageal varices?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is heel ulcer present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is oral present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show typical not advanced macerated stillborn?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is cystadenocarcinoma malignancy present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "do immature myeloid cells indicate foci of hepatocytes undergoing necrosis in this pas-d-stained biopsy from a patient with acute hepatitis b?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "are thalassaemia and hbd the haemoglobin disorders common in india?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "strict",
+      "question": "is the granuloma composed of epithelioid cells with sparse langhans ' giant cells and lymphocytes?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is urinary present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is oral present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is liver present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is gastrointestinal present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is malignant lymphoma present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show chronic osteomyelitis?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this good yellow color slide recklinghausen disease is present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is tuberculous peritonitis present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "is periphery grey-white with areas of haemorrhage and necrosis?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "is gangrene present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does this image show kidney, adult polycystic kidney?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is liver present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "strict",
+      "question": "is absence of palpebral fissure cleft palate present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does von recklinghausen disease is present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "does vasculature show source indicated?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "is endometrial polyp present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "is malignant thymoma present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "does failure to stain reveal a predominantly perivascular cellular infiltrate that marks positively with anti-cd4 antibodies?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "does this image show vasculitis, polyarteritis nodosa?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is mixed mesodermal tumor present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is lower chest and abdomen anterior present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is hepatobiliary present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "infarct",
+      "type": "open",
+      "answer": "hematologic, spleen, infarct",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "oral",
+      "type": "open",
+      "answer": "oral",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "gastrointestinal",
+      "type": "open",
+      "answer": "tongue",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "breast",
+      "type": "open",
+      "answer": "adenocarcinoma",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what has produced extensive discoloration?",
+      "gold": "hemorrhage of subcutaneous vessels",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "moderate acute rejection",
+      "type": "open",
+      "answer": "severe acute rejection",
+      "citations": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "where is peptide present in?",
+      "gold": "the core of the plaques as well as the surrounding region",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what does the lung biopsy specimen demonstrate?",
+      "gold": "large numbers of intraalveolar hemosiderin-laden macrophages",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "hematologic",
+      "type": "open",
+      "answer": "hematologic, bone marrow, gaucher cell",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "fibrosis mumps",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "brain",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "cyclops",
+      "type": "open",
+      "answer": "face",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "where is this?",
+      "gold": "pancreas",
+      "type": "open",
+      "answer": "nervous",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "chronic pancreatitis with cyst formation",
+      "type": "open",
+      "answer": "view of rectovesical pouch with obvious tumor nodules beneath peritoneum very good example",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what was diagnosis cell sarcoma?",
+      "gold": "reticulum",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "aspirated mucus excellent",
+      "type": "open",
+      "answer": "good close-up of needle tract with necrotic center",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "close-up view of gangrene",
+      "type": "open",
+      "answer": "large lesion",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "mucosal surface quite good",
+      "type": "open",
+      "answer": "opened uterus with polypoid lesion",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "lung",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "strict",
+      "question": "how is there no present to indicate the location of the tumor mass?",
+      "gold": "ovary",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "colon",
+      "type": "open",
+      "answer": "gastrointestinal",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "when is the absence of staining due to enzyme leakage?",
+      "gold": "after cell death",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [
+        4
+      ],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "female reproductive",
+      "type": "open",
+      "answer": "female reproductive",
+      "citations": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "blood",
+      "type": "open",
+      "answer": "hematologic",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "thrombosed esophageal varices",
+      "type": "open",
+      "answer": "heart",
+      "citations": [
+        1,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "liver",
+      "type": "open",
+      "answer": "hepatobiliary",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "where is this?",
+      "gold": "lung",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "hematologic",
+      "type": "open",
+      "answer": "joints",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "where is this part in the figure?",
+      "gold": "endocrine system",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "spleen",
+      "type": "open",
+      "answer": "hematologic",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "hemangioma",
+      "type": "open",
+      "answer": "hematologic",
+      "citations": [
+        1,
+        2,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "umbilical cord",
+      "type": "open",
+      "answer": "joints",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "but not good color petechiae and purpura case of stcell leukemia",
+      "type": "open",
+      "answer": "skin",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "gastrointestinal",
+      "type": "open",
+      "answer": "gastrointestinal",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "metastatic carcinoma breast",
+      "type": "open",
+      "answer": "hemorrhagic cystitis",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "molluscum contagiosum",
+      "type": "open",
+      "answer": "molluscum contagiosum",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "respiratory",
+      "type": "open",
+      "answer": "respiratory",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "where is this?",
+      "gold": "oral",
+      "type": "open",
+      "answer": "oral",
+      "citations": [
+        1,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "where is this?",
+      "gold": "lung",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "is six digits and syndactyly present?",
+      "gold": "six",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "joints",
+      "type": "open",
+      "answer": "subchondral sclerosis",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what is there exclusively in the tunica media unassociated with any significant inflammation?",
+      "gold": "calcification",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "strict",
+      "question": "what is present?",
+      "gold": "uterus",
+      "type": "open",
+      "answer": "gastrointestinal",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does this image show?",
+      "gold": "typical cells",
+      "type": "open",
+      "answer": "organisms easily seen",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what does normal skeletal muscle tissue have?",
+      "gold": "relatively uniform polygonal myofibers with peripherally placed nuclei that are tightly packed together into fascicles separated by scant connective tissue",
+      "type": "open",
+      "answer": "a brown stain",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "strict",
+      "question": "what has a predominantly solid growth pattern?",
+      "gold": "endometrioid type",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "is side present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is anomalous origin present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is lymphangiomatosis present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does the wall of the stomach in the region of pyloric canal show thick wall coated internally by brownish, tan and necrotic material which is organised blood clot arrow?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is leiomyomas present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is female reproductive present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show small intestine, multifocal ulcers and hemorrhages, mucosal congestion?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is capillary present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "do interstitial fibrosis and tubular atrophy consist of uncalcified osteoid?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "do small vegetations surround scattered, large, pale-staining lymphocytic and histiocytic variants popcorn cells?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does the cyst wall show palisade layer of histiocytes?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "is there increased cellularity due to proliferation of mesangial cels, endothelial cells and some epithelial cells and infiltration of the tuft by neutrophils and monocytes?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is oral present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is tuberculosis present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show garres osteomyelitis proliferative periosteitis?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "balanced",
+      "question": "does polyarteritis nodosa show low molecular weight keratin?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "balanced",
+      "question": "does peritoneal fluid show hyaline membrane disease?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show good example of large umbilical hernia?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is beckwith-wiedemann syndrome present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show esophagus, esophogeal varices?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show esophageal varices?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is heel ulcer present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is oral present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show typical not advanced macerated stillborn?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is cystadenocarcinoma malignancy present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "do immature myeloid cells indicate foci of hepatocytes undergoing necrosis in this pas-d-stained biopsy from a patient with acute hepatitis b?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "are thalassaemia and hbd the haemoglobin disorders common in india?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "balanced",
+      "question": "is the granuloma composed of epithelioid cells with sparse langhans ' giant cells and lymphocytes?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is urinary present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is oral present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is liver present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is gastrointestinal present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is malignant lymphoma present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show chronic osteomyelitis?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this good yellow color slide recklinghausen disease is present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is tuberculous peritonitis present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is periphery grey-white with areas of haemorrhage and necrosis?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is gangrene present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show kidney, adult polycystic kidney?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is liver present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "balanced",
+      "question": "is absence of palpebral fissure cleft palate present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does von recklinghausen disease is present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does vasculature show source indicated?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is endometrial polyp present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "is malignant thymoma present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does failure to stain reveal a predominantly perivascular cellular infiltrate that marks positively with anti-cd4 antibodies?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "does this image show vasculitis, polyarteritis nodosa?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is mixed mesodermal tumor present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is lower chest and abdomen anterior present?",
+      "gold": "no",
+      "type": "closed",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is hepatobiliary present?",
+      "gold": "yes",
+      "type": "closed",
+      "answer": "yes",
+      "citations": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "infarct",
+      "type": "open",
+      "answer": "hematologic, spleen, infarct",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "oral",
+      "type": "open",
+      "answer": "oral",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "gastrointestinal",
+      "type": "open",
+      "answer": "tongue",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "breast",
+      "type": "open",
+      "answer": "adenocarcinoma",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what has produced extensive discoloration?",
+      "gold": "hemorrhage of subcutaneous vessels",
+      "type": "open",
+      "answer": "petechiae",
+      "citations": [
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "moderate acute rejection",
+      "type": "open",
+      "answer": "severe acute rejection",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "where is peptide present in?",
+      "gold": "the core of the plaques as well as the surrounding region",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "what does the lung biopsy specimen demonstrate?",
+      "gold": "large numbers of intraalveolar hemosiderin-laden macrophages",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "hematologic",
+      "type": "open",
+      "answer": "hematologic, bone marrow, gaucher cell",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "fibrosis mumps",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "brain",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "cyclops",
+      "type": "open",
+      "answer": "face",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "where is this?",
+      "gold": "pancreas",
+      "type": "open",
+      "answer": "nervous",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "chronic pancreatitis with cyst formation",
+      "type": "open",
+      "answer": "view of rectovesical pouch with obvious tumor nodules beneath peritoneum",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what was diagnosis cell sarcoma?",
+      "gold": "reticulum",
+      "type": "open",
+      "answer": "no",
+      "citations": [],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "aspirated mucus excellent",
+      "type": "open",
+      "answer": "good close-up of needle tract with necrotic center",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "close-up view of gangrene",
+      "type": "open",
+      "answer": "large lesion",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "mucosal surface quite good",
+      "type": "open",
+      "answer": "opened uterus with polypoid lesion",
+      "citations": [
+        1,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "lung",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "similarity"
+    },
+    {
+      "style": "balanced",
+      "question": "how is there no present to indicate the location of the tumor mass?",
+      "gold": "ovary",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "colon",
+      "type": "open",
+      "answer": "gastrointestinal",
+      "citations": [
+        1,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "when is the absence of staining due to enzyme leakage?",
+      "gold": "after cell death",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "female reproductive",
+      "type": "open",
+      "answer": "female reproductive",
+      "citations": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "blood",
+      "type": "open",
+      "answer": "malaria plasmodium vivax",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "thrombosed esophageal varices",
+      "type": "open",
+      "answer": "heart",
+      "citations": [
+        1,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "liver",
+      "type": "open",
+      "answer": "hepatobiliary",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "where is this?",
+      "gold": "lung",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "hematologic",
+      "type": "open",
+      "answer": "joints",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "where is this part in the figure?",
+      "gold": "endocrine system",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "spleen",
+      "type": "open",
+      "answer": "hematologic",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "hemangioma",
+      "type": "open",
+      "answer": "hematologic",
+      "citations": [
+        1,
+        2,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "umbilical cord",
+      "type": "open",
+      "answer": "joints",
+      "citations": [
+        3,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "but not good color petechiae and purpura case of stcell leukemia",
+      "type": "open",
+      "answer": "skin",
+      "citations": [
+        1,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "gastrointestinal",
+      "type": "open",
+      "answer": "gastrointestinal",
+      "citations": [
+        1,
+        2
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "metastatic carcinoma breast",
+      "type": "open",
+      "answer": "hemorrhagic cystitis",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "molluscum contagiosum",
+      "type": "open",
+      "answer": "molluscum contagiosum",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "respiratory",
+      "type": "open",
+      "answer": "respiratory",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "cardiovascular",
+      "type": "open",
+      "answer": "cardiovascular",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "where is this?",
+      "gold": "oral",
+      "type": "open",
+      "answer": "oral",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "where is this?",
+      "gold": "lung",
+      "type": "open",
+      "answer": "lung",
+      "citations": [
+        1,
+        3,
+        5
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "is six digits and syndactyly present?",
+      "gold": "six",
+      "type": "open",
+      "answer": "no",
+      "citations": [
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "joints",
+      "type": "open",
+      "answer": "subchondral sclerosis",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is there exclusively in the tunica media unassociated with any significant inflammation?",
+      "gold": "calcification",
+      "type": "open",
+      "answer": "smooth muscle",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what is present?",
+      "gold": "uterus",
+      "type": "open",
+      "answer": "gastrointestinal",
+      "citations": [
+        1,
+        4
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does this image show?",
+      "gold": "typical cells",
+      "type": "open",
+      "answer": "organisms",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what does normal skeletal muscle tissue have?",
+      "gold": "relatively uniform polygonal myofibers with peripherally placed nuclei that are tightly packed together into fascicles separated by scant connective tissue",
+      "type": "open",
+      "answer": "a brown stain",
+      "citations": [
+        1
+      ],
+      "guard": null
+    },
+    {
+      "style": "balanced",
+      "question": "what has a predominantly solid growth pattern?",
+      "gold": "endometrioid type",
+      "type": "open",
+      "answer": "insufficient evidence",
+      "citations": [],
+      "guard": "llm"
+    }
+  ]
+}

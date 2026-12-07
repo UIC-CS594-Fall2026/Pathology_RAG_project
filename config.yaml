@@ -1,0 +1,44 @@
+
+seed: 42
+
+paths:
+  raw_cache: data/hf_cache        
+  processed: data/processed     
+  artifacts: artifacts          
+  results: results
+
+data:
+  dataset_name: flaviagiammarino/path-vqa
+  max_train_images: null
+
+embedding:
+  model: plip
+  models:
+    plip: vinid/plip
+    clip: openai/clip-vit-base-patch32
+  batch_size: 64
+  device: auto                    
+
+index:
+  type: flat                     
+  hnsw_m: 32
+  hnsw_ef_search: 64
+
+retrieval:
+  k: 5
+  rrf_k: 60                      
+  question_weight: 0.25
+
+llm:
+  backend: ollama                 
+  model: qwen2.5:7b
+  ollama_url: http://localhost:11434
+  prompt_style: balanced
+  temperature: 0.0
+  max_tokens: 300
+  min_score: 0.835
+
+eval:
+  n_qa_samples: 500
+  k_values: [1, 5, 10]
+  rag_k_values: [1, 3, 5, 10]

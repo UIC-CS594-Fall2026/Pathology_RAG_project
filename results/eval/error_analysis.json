@@ -1,0 +1,38 @@
+{
+  "system": "rag@5",
+  "open_buckets": {
+    "correct": 59,
+    "wrong_answer_in_context": 60,
+    "wrong_retrieval_miss": 39,
+    "wrong_not_in_kb": 51,
+    "abstained": 41
+  },
+  "open_n": 250,
+  "closed_confusion": {
+    "gold=no/pred=no": 105,
+    "gold=no/pred=other": 5,
+    "gold=no/pred=yes": 7,
+    "gold=yes/pred=no": 73,
+    "gold=yes/pred=other": 7,
+    "gold=yes/pred=yes": 53
+  },
+  "fixed_vs_no_rag": 115,
+  "broken_vs_no_rag": 21,
+  "open_em_by_question_start": [
+    {
+      "start": "what is",
+      "n": 118,
+      "em": 0.22
+    },
+    {
+      "start": "what does",
+      "n": 54,
+      "em": 0.167
+    },
+    {
+      "start": "where is",
+      "n": 31,
+      "em": 0.548
+    }
+  ]
+}
