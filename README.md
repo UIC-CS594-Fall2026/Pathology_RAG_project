@@ -135,8 +135,8 @@ conda create -n pathrag python=3.11 -y
 conda activate pathrag
 
 # 2. install pytorch (pick one)
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128   # NVIDIA GPU
-pip install torch torchvision                                                      # CPU only
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128   
+pip install torch torchvision                                                      
 
 # 3. install the rest + this package
 pip install -r requirements.txt
