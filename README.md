@@ -461,4 +461,4 @@ The project also showed me that better retrieval does not necessarily result in 
 
 ## 8. Video demo
 
-<<VIDEO LINK>>
+<<https://drive.google.com/file/d/1fWxnYkMNrRna7YozXp2Q6Z6GwAv4JW1s/view?usp=sharing>>
